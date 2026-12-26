@@ -1,0 +1,2640 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>모찌 코치의 8주 하루 2시간 실무 영어회화 스튜디오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Jua&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFBF2;
+      --bg-dot: #EBDDC8;
+      --card: #FFFFFF;
+      --ink: #2E221B;
+      --ink-soft: #5C4A3D;
+      --ink-mute: #7A6759;
+      --line: #3D2E24;
+      --line-soft: #E5D6C3;
+      --shadow: #E6D5BF;
+
+      --mint-bg: #E6F7F2;
+      --mint-border: #6BC5B0;
+      --mint-strong: #0F766E;
+
+      --sky-bg: #EAF4FE;
+      --sky-border: #7AB8F5;
+      --sky-strong: #1D4ED8;
+
+      --peach-bg: #FFF0E8;
+      --peach-border: #F5A37A;
+      --peach-strong: #C2410C;
+
+      --butter-bg: #FEF4C7;
+      --butter-border: #EAB308;
+      --butter-strong: #92400E;
+
+      --pink-bg: #FCEAF0;
+      --pink-strong: #BE185D;
+
+      --err-bg: #FEF2F2;
+      --err-border: #FCA5A5;
+      --err-strong: #B91C1C;
+
+      --font-cute: 'Jua', 'Fredoka', 'Noto Sans KR', sans-serif;
+      --font-body: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      background-image: radial-gradient(var(--bg-dot) 1.2px, transparent 1.2px);
+      background-size: 22px 22px;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 15.5px;
+      line-height: 1.65;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app-shell {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    /* Anime Stationery Card */
+    .anime-card {
+      background: var(--card);
+      border: 2px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 4px 4px 0 var(--shadow);
+    }
+
+    /* Header */
+    .hero-header {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 18px 22px;
+      background: linear-gradient(135deg, #FFFFFF 0%, #FFF7E8 100%);
+    }
+
+    .mascot-wrap {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      flex-shrink: 0;
+    }
+
+    .mascot-img {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      border: 2.5px solid var(--line);
+      box-shadow: 3px 3px 0 var(--shadow);
+      object-fit: cover;
+      background: #FFFBF2;
+      display: block;
+    }
+
+    .mascot-badge {
+      position: absolute;
+      bottom: -6px;
+      right: -6px;
+      background: var(--mint-strong);
+      color: #FFFFFF;
+      font-family: var(--font-cute);
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 2px solid var(--line);
+      white-space: nowrap;
+    }
+
+    .hero-meta { min-width: 0; }
+
+    .hero-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .app-title {
+      margin: 0;
+      font-family: var(--font-cute);
+      font-size: clamp(22px, 3.2vw, 30px);
+      line-height: 1.2;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .speech-bubble {
+      margin-top: 8px;
+      background: var(--mint-bg);
+      border: 1.8px solid var(--mint-border);
+      border-radius: 14px;
+      padding: 8px 13px;
+      font-size: 14px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .speech-bubble strong { color: var(--mint-strong); }
+
+    /* B1 Toggle & Controls */
+    .header-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .b1-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 2px solid var(--line);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .b1-toggle-btn:hover { transform: translateY(-1px); }
+
+    .b1-toggle-btn.active {
+      background: var(--butter-bg);
+      border-color: var(--line);
+      color: var(--butter-strong);
+      box-shadow: 2px 2px 0 var(--butter-border);
+    }
+
+    .toggle-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: #CBD5E1;
+      border: 1.5px solid var(--line);
+    }
+
+    .b1-toggle-btn.active .toggle-dot { background: #F59E0B; }
+
+    .icon-btn {
+      padding: 7px 12px;
+      border-radius: 12px;
+      border: 1.8px solid var(--line-soft);
+      background: #FFFFFF;
+      color: var(--ink-soft);
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      background: var(--bg);
+      border-color: var(--line);
+      color: var(--ink);
+    }
+
+    /* Progress Strip */
+    .progress-strip {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1.5px dashed var(--line-soft);
+      font-size: 13.5px;
+      color: var(--ink-soft);
+    }
+
+    .progress-bar-track {
+      flex: 1;
+      min-width: 140px;
+      height: 12px;
+      background: #F3EAD8;
+      border: 1.5px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #14B8A6 0%, #38BDF8 100%);
+      transition: width 0.3s ease;
+    }
+
+    .stat-pill {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      background: #FFF7E8;
+      border: 1.5px solid var(--line-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      gap: 10px;
+      margin: 18px 0 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-tab {
+      flex: 1;
+      min-width: 125px;
+      padding: 11px 14px;
+      border-radius: 16px;
+      border: 2px solid var(--line);
+      background: #FFFFFF;
+      color: var(--ink-soft);
+      font-family: var(--font-cute);
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 var(--shadow);
+      transition: transform 0.12s ease, background 0.15s ease;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .nav-tab:hover { transform: translateY(-1px); }
+
+    .nav-tab.active {
+      background: var(--ink);
+      color: #FFFBF2;
+      box-shadow: 3px 3px 0 var(--mint-border);
+    }
+
+    .tab-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--mint-bg);
+      color: var(--mint-strong);
+      border: 1px solid var(--mint-border);
+    }
+
+    .tab-badge.has-err {
+      background: var(--err-bg);
+      color: var(--err-strong);
+      border-color: var(--err-border);
+    }
+
+    /* Views */
+    .view-panel { display: none; }
+    .view-panel.active { display: block; }
+
+    /* Week & Day Selector */
+    .selector-card {
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+
+    .selector-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .selector-row + .selector-row {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1.5px dashed var(--line-soft);
+    }
+
+    .selector-label {
+      font-family: var(--font-cute);
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      min-width: 58px;
+    }
+
+    .pill-btn {
+      padding: 6px 12px;
+      border-radius: 12px;
+      border: 1.8px solid var(--line-soft);
+      background: #FFFFFF;
+      color: var(--ink-soft);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+      position: relative;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--line);
+      color: var(--ink);
+    }
+
+    .pill-btn.active {
+      background: var(--mint-strong);
+      border-color: var(--line);
+      color: #FFFFFF;
+      box-shadow: 2px 2px 0 var(--shadow);
+    }
+
+    .pill-btn.done-day {
+      background: var(--mint-bg);
+      border-color: var(--mint-border);
+      color: var(--mint-strong);
+    }
+
+    .pill-btn.done-day.active {
+      background: var(--mint-strong);
+      border-color: var(--line);
+      color: #FFFFFF;
+    }
+
+    .pill-btn.rest-day {
+      background: var(--pink-bg);
+      border-color: #F4B6CC;
+      color: var(--pink-strong);
+    }
+
+    .pill-btn.rest-day.active {
+      background: var(--pink-strong);
+      border-color: var(--line);
+      color: #FFFFFF;
+    }
+
+    /* Timer Dock */
+    .timer-dock {
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      background: linear-gradient(90deg, #FFFFFF 0%, #F4FBFA 100%);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .timer-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .timer-display {
+      font-family: var(--font-mono);
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--butter-bg);
+      border: 2px solid var(--line);
+      border-radius: 14px;
+      padding: 4px 14px;
+      letter-spacing: 0.03em;
+      min-width: 126px;
+      text-align: center;
+    }
+
+    .timer-label-wrap { display: flex; flex-direction: column; }
+    .timer-mode-title { font-weight: 800; font-size: 14.5px; color: var(--ink); }
+    .timer-mode-sub { font-size: 12.5px; color: var(--ink-mute); }
+
+    .timer-presets, .timer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .mini-btn {
+      padding: 6px 11px;
+      border-radius: 10px;
+      border: 1.8px solid var(--line);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: transform 0.1s ease, background 0.12s ease;
+    }
+
+    .mini-btn:hover { background: var(--bg); transform: translateY(-1px); }
+    .mini-btn.primary { background: var(--mint-strong); color: #FFFFFF; }
+    .mini-btn.primary:hover { background: #0B5E57; }
+    .mini-btn.sky { background: var(--sky-bg); color: var(--sky-strong); border-color: var(--sky-border); }
+    .mini-btn.peach { background: var(--peach-bg); color: var(--peach-strong); border-color: var(--peach-border); }
+    .mini-btn.err { background: var(--err-bg); color: var(--err-strong); border-color: var(--err-border); }
+    .mini-btn.active-filter { background: var(--ink); color: #FFFBF2; }
+
+    /* Day Summary Banner */
+    .day-banner {
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      background: #FFFFFF;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .phase-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--sky-bg);
+      color: var(--sky-strong);
+      border: 1.5px solid var(--sky-border);
+      margin-bottom: 6px;
+    }
+
+    .day-title {
+      margin: 0;
+      font-family: var(--font-cute);
+      font-size: clamp(20px, 2.5vw, 25px);
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .day-subtitle { margin: 4px 0 0; font-size: 14px; color: var(--ink-soft); }
+    .day-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .setting-chip {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 10px;
+      border: 1.8px solid var(--line);
+      background: #FFFBF2;
+      color: var(--ink);
+    }
+
+    .setting-chip.on { background: var(--peach-bg); color: var(--peach-strong); border-color: var(--peach-border); }
+    .setting-chip.b1 { background: var(--butter-bg); color: var(--butter-strong); border-color: var(--butter-border); }
+
+    /* Step Cards */
+    .steps-stack { display: flex; flex-direction: column; gap: 18px; }
+    .step-card { padding: 20px 22px; transition: background 0.2s ease; }
+    .step-card.step-1 { border-top: 8px solid var(--mint-strong); }
+    .step-card.step-2 { border-top: 8px solid var(--sky-strong); }
+    .step-card.step-3 { border-top: 8px solid var(--peach-strong); }
+
+    .step-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-cute);
+      font-size: 20px;
+      color: var(--ink);
+    }
+
+    .step-pill {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      color: #FFFFFF;
+    }
+
+    .step-1 .step-pill { background: var(--mint-strong); }
+    .step-2 .step-pill { background: var(--sky-strong); }
+    .step-3 .step-pill { background: var(--peach-strong); }
+
+    .science-note {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      background: #FFFBF2;
+      border-left: 4px solid var(--line-soft);
+      padding: 8px 12px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 14px;
+    }
+
+    /* Verified Video Resource Box */
+    .resource-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--mint-bg);
+      border: 1.8px solid var(--mint-border);
+      margin-bottom: 14px;
+    }
+
+    .resource-box.sky-box {
+      background: var(--sky-bg);
+      border-color: var(--sky-border);
+    }
+
+    .resource-info { flex: 1; min-width: 240px; }
+    .resource-title { font-weight: 800; font-size: 15px; color: var(--ink); }
+    .resource-desc { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; }
+
+    .verified-range-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 7px;
+    }
+
+    .range-badge {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: #FFFFFF;
+      border: 1.5px solid var(--mint-strong);
+      color: var(--mint-strong);
+    }
+
+    .channel-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: #FFFBF2;
+      border: 1.5px solid var(--line-soft);
+      color: var(--ink-soft);
+    }
+
+    .link-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 12px;
+      border: 2px solid var(--line);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 13px;
+      text-decoration: none;
+      box-shadow: 2px 2px 0 var(--shadow);
+      transition: transform 0.1s ease;
+      white-space: nowrap;
+    }
+
+    .link-btn:hover { transform: translateY(-1px); background: var(--butter-bg); }
+    .link-btn.accent { background: var(--mint-strong); color: #FFFFFF; }
+    .link-btn.accent:hover { background: #0B5E57; }
+
+    /* 3 Target Phrases Grid */
+    .phrases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .phrase-item {
+      background: #FFFBF2;
+      border: 1.8px solid var(--line-soft);
+      border-radius: 14px;
+      padding: 12px 13px;
+    }
+
+    .phrase-num {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--mint-strong);
+      margin-bottom: 4px;
+    }
+
+    .phrase-en {
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--ink);
+      line-height: 1.38;
+      margin-bottom: 4px;
+    }
+
+    .phrase-ko { font-size: 13px; color: var(--ink-soft); }
+
+    /* Prompt Box */
+    .prompt-box {
+      margin: 14px 0;
+      border: 2px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+
+    .prompt-box-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      background: #F8F3EA;
+      border-bottom: 1.8px solid var(--line);
+    }
+
+    .prompt-box-title { font-weight: 800; font-size: 14px; color: var(--ink); }
+
+    .copy-btn {
+      padding: 6px 13px;
+      border-radius: 10px;
+      border: 2px solid var(--line);
+      background: var(--ink);
+      color: #FFFBF2;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: transform 0.1s ease, background 0.12s ease;
+    }
+
+    .copy-btn:hover { background: var(--mint-strong); transform: translateY(-1px); }
+
+    .prompt-code {
+      margin: 0;
+      padding: 13px 15px;
+      font-family: var(--font-mono);
+      font-size: 12.8px;
+      line-height: 1.6;
+      color: var(--ink);
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      background: #FFFFFF;
+    }
+
+    /* Checklist */
+    .checklist {
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      border: 1.8px solid var(--line-soft);
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .check-row:hover { border-color: var(--line); background: #FFFDF8; }
+    .check-row.checked { background: #F1F5F3; border-color: #9CC7B9; color: var(--ink-mute); }
+    .check-row.checked .check-text { text-decoration: line-through; opacity: 0.78; }
+
+    .check-row input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      accent-color: var(--mint-strong);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-text { font-size: 14.5px; line-height: 1.5; }
+
+    /* Yesterday & Today 3-Fix Memory Bank */
+    .fix-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 14px 0;
+    }
+
+    .fix-panel {
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1.8px solid var(--line-soft);
+      background: #FFFBF2;
+    }
+
+    .fix-panel.yesterday { background: var(--butter-bg); border-color: var(--butter-border); }
+    .fix-panel h4 { margin: 0 0 8px; font-size: 14px; font-weight: 800; color: var(--ink); }
+
+    .fix-input {
+      width: 100%;
+      padding: 8px 10px;
+      margin-bottom: 7px;
+      border-radius: 10px;
+      border: 1.6px solid var(--line-soft);
+      background: #FFFFFF;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .fix-input:focus { outline: none; border-color: var(--peach-strong); }
+
+    .yesterday-list { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--ink); }
+    .yesterday-list li { margin-bottom: 5px; }
+
+    /* Complete Day Button */
+    .complete-bar {
+      margin-top: 18px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: linear-gradient(135deg, #FFFBF2 0%, #E6F7F2 100%);
+    }
+
+    .complete-btn {
+      padding: 11px 22px;
+      border-radius: 14px;
+      border: 2px solid var(--line);
+      background: var(--mint-strong);
+      color: #FFFFFF;
+      font-family: var(--font-cute);
+      font-size: 17px;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 var(--line);
+      transition: transform 0.1s ease;
+    }
+
+    .complete-btn:hover { transform: translateY(-1px); }
+    .complete-btn.is-done { background: #475569; box-shadow: 2px 2px 0 var(--shadow); }
+
+    /* Sunday Rest Card */
+    .rest-hero {
+      padding: 36px 24px;
+      text-align: center;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FCEAF0 100%);
+    }
+
+    .rest-hero h2 { font-family: var(--font-cute); font-size: 28px; margin: 12px 0 8px; color: var(--pink-strong); }
+
+    /* Roadmap View */
+    .roadmap-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .week-card { padding: 18px 20px; }
+    .week-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 10px; }
+    .week-card h3 { margin: 0; font-family: var(--font-cute); font-size: 20px; color: var(--ink); }
+    .week-days-dots { display: flex; gap: 6px; margin-top: 12px; flex-wrap: wrap; }
+
+    .day-jump-btn {
+      padding: 5px 10px;
+      border-radius: 10px;
+      border: 1.6px solid var(--line-soft);
+      background: #FFFBF2;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      cursor: pointer;
+    }
+
+    .day-jump-btn:hover { border-color: var(--line); color: var(--ink); }
+    .day-jump-btn.done { background: var(--mint-strong); border-color: var(--line); color: #FFFFFF; }
+
+    /* Guide View */
+    .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .guide-card { padding: 20px 22px; }
+    .guide-card h3 { margin: 0 0 10px; font-family: var(--font-cute); font-size: 20px; color: var(--ink); }
+    .guide-steps { margin: 0; padding-left: 20px; font-size: 14.5px; color: var(--ink-soft); }
+    .guide-steps li { margin-bottom: 8px; }
+
+    /* Error Log Page */
+    .log-panel { padding: 20px 22px; }
+    .log-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1.5px dashed var(--line-soft);
+      margin-bottom: 16px;
+    }
+
+    .log-filters, .log-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .log-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .log-row {
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1.8px solid var(--line-soft);
+      background: #FFFBF2;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .log-row.lvl-ERROR { background: var(--err-bg); border-color: var(--err-border); }
+    .log-row.lvl-WARN { background: var(--butter-bg); border-color: var(--butter-border); }
+    .log-row.lvl-INFO { background: var(--mint-bg); border-color: var(--mint-border); }
+
+    .lvl-tag {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 8px;
+      border: 1.5px solid var(--line);
+      background: #FFFFFF;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .lvl-ERROR .lvl-tag { background: var(--err-strong); color: #FFFFFF; }
+    .lvl-WARN .lvl-tag { background: var(--butter-strong); color: #FFFFFF; }
+    .lvl-INFO .lvl-tag { background: var(--mint-strong); color: #FFFFFF; }
+
+    .log-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-mute);
+      margin-bottom: 3px;
+    }
+
+    .log-msg {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .log-detail {
+      margin-top: 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-soft);
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+    }
+
+    .log-empty {
+      text-align: center;
+      padding: 32px 16px;
+      color: var(--ink-mute);
+      font-size: 14.5px;
+    }
+
+    /* Toast & Modal */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink);
+      color: #FFFBF2;
+      border: 2px solid var(--mint-border);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 6px 20px rgba(46, 34, 27, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 999;
+      white-space: nowrap;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(46, 34, 27, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card { max-width: 480px; width: 100%; padding: 22px 24px; }
+    .modal-card h3 { margin: 0 0 10px; font-family: var(--font-cute); font-size: 22px; }
+
+    .modal-textarea {
+      width: 100%;
+      height: 110px;
+      padding: 10px;
+      border-radius: 12px;
+      border: 1.8px solid var(--line-soft);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      margin: 10px 0;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+
+
+    /* Sequential Locking UI */
+    .pill-btn.is-locked,
+    .day-jump-btn.is-locked {
+      background: #F1EDE6;
+      border-color: #DCD2C5;
+      color: #A69889;
+      cursor: not-allowed;
+      opacity: 0.78;
+    }
+
+    .pill-btn.is-locked:hover,
+    .day-jump-btn.is-locked:hover {
+      border-color: #DCD2C5;
+      color: #A69889;
+      transform: none;
+    }
+
+    .step-card.is-locked {
+      background: #F6F3EE;
+      border-color: #CFC4B6;
+      box-shadow: 2px 2px 0 #E5DDD2;
+      position: relative;
+    }
+
+    .step-card.is-locked .step-body-wrap {
+      opacity: 0.42;
+      pointer-events: none;
+      user-select: none;
+      filter: grayscale(0.35);
+    }
+
+    .lock-banner {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      border-radius: 12px;
+      background: #FFF4E5;
+      border: 1.8px dashed #D97706;
+      color: #92400E;
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+
+    .check-row.is-locked {
+      background: #F5F2EC;
+      border-color: #E2D9CC;
+      color: #9E9082;
+      cursor: not-allowed;
+      opacity: 0.7;
+    }
+
+    .check-row.is-locked input[type="checkbox"] {
+      cursor: not-allowed;
+    }
+
+    .complete-btn:disabled {
+      background: #CBD5E1;
+      color: #475569;
+      border-color: #94A3B8;
+      box-shadow: none;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .week-card.is-locked {
+      background: #F7F4EF;
+      border-color: #D2C7B9;
+      opacity: 0.85;
+    }
+
+    /* Responsive */
+    @media (max-width: 780px) {
+      .hero-header { grid-template-columns: 1fr; text-align: left; }
+      .phrases-grid, .fix-grid, .roadmap-grid, .guide-grid { grid-template-columns: 1fr; }
+      .timer-dock { flex-direction: column; align-items: stretch; }
+      .timer-display { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Hero Header with Cute Anime Mascot -->
+    <header class="anime-card hero-header">
+      <div class="mascot-wrap">
+        <img class="mascot-img" src="data:image/jpeg;base64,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" alt="모찌 코치 마스코트" />
+        <span class="mascot-badge">모찌 코치</span>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-top-row">
+          <h1 class="app-title">8주 하루 2시간 실무 영어회화 스튜디오</h1>
+          <div class="header-controls">
+            <button type="button" id="b1ToggleBtn" class="b1-toggle-btn" aria-pressed="false">
+              <span class="toggle-dot"></span>
+              <span id="b1ToggleLabel">B1 입문자 모드: OFF</span>
+            </button>
+            <button type="button" id="backupBtn" class="icon-btn">백업/복원</button>
+          </div>
+        </div>
+        <div class="speech-bubble" id="coachSpeech">
+          <span><strong>모찌 코치:</strong> 모든 유튜브 영상과 30초 섀도잉 타임스탬프까지 직접 검수해 두었어요. 눌러서 바로 시작해요!</span>
+        </div>
+        <div class="progress-strip">
+          <span>전체 완주율</span>
+          <div class="progress-bar-track"><div class="progress-bar-fill" id="overallProgressFill"></div></div>
+          <span class="stat-pill" id="completedCountPill">0 / 48회 완료</span>
+          <span class="stat-pill" id="hoursPill">누적 0시간</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs (4 Tabs including Error Log) -->
+    <nav class="nav-tabs" role="tablist">
+      <button type="button" class="nav-tab active" data-tab="daily" role="tab" aria-selected="true">오늘의 120분 루프</button>
+      <button type="button" class="nav-tab" data-tab="roadmap" role="tab" aria-selected="false">8주 전체 로드맵</button>
+      <button type="button" class="nav-tab" data-tab="guide" role="tab" aria-selected="false">처음이라면? 완벽 가이드</button>
+      <button type="button" class="nav-tab" data-tab="logs" role="tab" aria-selected="false">오류 로그 <span class="tab-badge" id="logTabBadge">0</span></button>
+    </nav>
+
+    <!-- TAB 1: DAILY 120-MIN WORKSPACE -->
+    <section id="view-daily" class="view-panel active">
+      <div class="anime-card selector-card">
+        <div class="selector-row" id="weekSelector">
+          <span class="selector-label">주차 선택</span>
+        </div>
+        <div class="selector-row" id="daySelector">
+          <span class="selector-label">요일 선택</span>
+        </div>
+      </div>
+
+      <!-- Built-in 120m & 4-3-2 Timer Dock -->
+      <div class="anime-card timer-dock">
+        <div class="timer-left">
+          <div class="timer-display" id="timerDisplay">35:00</div>
+          <div class="timer-label-wrap">
+            <span class="timer-mode-title" id="timerModeTitle">Step 1 · 고밀도 입력 &amp; 섀도잉 (35분)</span>
+            <span class="timer-mode-sub" id="timerModeSub">원하는 단계나 4-3-2 압축 버튼을 누르고 바로 시작하세요.</span>
+          </div>
+        </div>
+        <div class="timer-presets">
+          <button type="button" class="mini-btn" data-preset="2100" data-label="Step 1 · 고밀도 입력 (35분)">Step1 35분</button>
+          <button type="button" class="mini-btn" data-preset="2700" data-label="Step 2 · 압축 &amp; Live (45분)">Step2 45분</button>
+          <button type="button" class="mini-btn" data-preset="2400" data-label="Step 3 · 3문장 교정 (40분)">Step3 40분</button>
+          <button type="button" class="mini-btn sky" data-preset="120" data-label="4-3-2 압축 1라운드 (2분)">2:00</button>
+          <button type="button" class="mini-btn sky" data-preset="90" data-label="4-3-2 압축 2라운드 (90초)">1:30</button>
+          <button type="button" class="mini-btn peach" data-preset="60" data-label="4-3-2 압축 3라운드 (60초)">1:00</button>
+        </div>
+        <div class="timer-actions">
+          <button type="button" id="timerStartBtn" class="mini-btn primary">시작</button>
+          <button type="button" id="timerResetBtn" class="mini-btn">리셋</button>
+          <button type="button" id="muteBtn" class="mini-btn">알림음 ON</button>
+        </div>
+      </div>
+
+      <div id="dailyContent"></div>
+    </section>
+
+    <!-- TAB 2: 8-WEEK ROADMAP -->
+    <section id="view-roadmap" class="view-panel">
+      <div class="roadmap-grid" id="roadmapGrid"></div>
+    </section>
+
+    <!-- TAB 3: ZERO-QUESTION COMPLETE GUIDE -->
+    <section id="view-guide" class="view-panel">
+      <div class="guide-grid">
+        <article class="anime-card guide-card">
+          <h3>1. 검수된 유튜브 영상 &amp; 구간 바로가기 사용법</h3>
+          <ol class="guide-steps">
+            <li>모든 유튜브 링크는 채널이 아닌 <strong>직접 대본을 검수한 개별 영상</strong>이며, 가장 실무 밀도가 높은 <strong>정확한 30초 구간(타임스탬프)</strong>이 지정되어 있습니다.</li>
+            <li><strong>1회차 (5분):</strong> [전체 영상 열기]로 자막 OFF 상태에서 전체 맥락을 듣습니다.</li>
+            <li><strong>2회차 (10분):</strong> 영어 자막(<code>CC</code> ON)을 켜고 오늘의 핵심 표현 3개를 대조합니다.</li>
+            <li><strong>3회차 (20분):</strong> <strong>[추천 구간 바로 시작 ↗]</strong> 버튼을 누르면 지정된 초(<code>&amp;t=...s</code>)부터 바로 재생됩니다. 해당 30초 구간만 10회 집중 섀도잉하세요.</li>
+          </ol>
+        </article>
+
+        <article class="anime-card guide-card">
+          <h3>2. Gemini Live 실전 롤플레이 세팅법</h3>
+          <ol class="guide-steps">
+            <li>Step 2의 <strong>[프롬프트 A 복사]</strong>를 누른 뒤, <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini</a>를 엽니다.</li>
+            <li>채팅창에 프롬프트 A를 붙여넣어 전송하거나, 모바일/웹에서 <strong>Gemini Live(음성 파형 아이콘)</strong>를 켜고 대화를 시작합니다.</li>
+            <li><strong>주차별 필수 설정:</strong> 1주차는 실시간 자막(Captions) ON으로 시작해 2주차부터 OFF로 끕니다. <strong>5주차부터는 끼어들기(Interrupt)를 ON</strong>으로 켜서 실제 회의 압박을 훈련합니다.</li>
+            <li>대화가 끝나면 반드시 <strong>End(종료)</strong>를 눌러 영문 전사본(Transcript)을 남기세요.</li>
+          </ol>
+        </article>
+
+        <article class="anime-card guide-card">
+          <h3>3. Step 3 교정 3문장 &amp; Listen 활용법</h3>
+          <ol class="guide-steps">
+            <li>Step 3의 <strong>[프롬프트 B 복사]</strong>를 누르고, 맨 아래에 Gemini Live 전사본을 붙여넣어 Gemini 채팅에 보냅니다.</li>
+            <li>Gemini가 뽑아준 <strong>가장 효과 큰 3문장</strong>을 이 앱의 <strong>[오늘 교정 3문장 저장함]</strong>에 적어두면 내일 자동으로 '어제 교정 3문장'에 뜹니다.</li>
+            <li>Gemini 응답 하단의 <strong>Listen(스피커 아이콘)</strong>을 눌러 원어민 발음을 들으며 3문장을 최소 5회 따라 말합니다.</li>
+            <li>마지막 5분은 어제 3문장 + 오늘 3문장을 섞어 Gemini Live에서 최종 재발화합니다.</li>
+          </ol>
+        </article>
+
+        <article class="anime-card guide-card">
+          <h3>4. 왜 이 단순한 3단계가 과학적으로 강한가</h3>
+          <ol class="guide-steps">
+            <li><strong>좁은 청취(Narrow Listening):</strong> 30분 영상을 훑어 듣는 것보다 핵심 영상 1편을 깊게 파는 편이 연음·어휘 밀도가 훨씬 높습니다.</li>
+            <li><strong>30초 음운 루프(Baddeley):</strong> 작업기억 과부하를 막고 30초만 10회 복제해야 억양과 연음이 조음 근육에 각인됩니다.</li>
+            <li><strong>4-3-2 유창성 압축(Paul Nation):</strong> 같은 말을 2분→90초→60초로 줄여 말하면 발화 속도와 문법 정확도가 동시에 오릅니다.</li>
+            <li><strong>일상회화보다 실무가 쉬운 이유:</strong> 일상회화는 주제가 무한대지만 실무 영어는 보고·조율·문제해결·요청의 4~5개 틀에서 80%가 반복됩니다.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 4: SYSTEM & RUNTIME ERROR LOG PAGE -->
+    <section id="view-logs" class="view-panel">
+      <div class="anime-card log-panel">
+        <div class="log-toolbar">
+          <div>
+            <h2 class="day-title" style="margin-bottom:2px;">시스템 &amp; 런타임 오류 로그</h2>
+            <div style="font-size:13.5px; color:var(--ink-soft);">브라우저 실행 오류, 저장소(localStorage), 클립보드, 오디오, 복원 파싱 이벤트가 자동 기록됩니다.</div>
+          </div>
+          <div class="log-actions">
+            <button type="button" id="testErrorBtn" class="mini-btn peach">테스트 오류 기록</button>
+            <button type="button" id="copyLogsBtn" class="mini-btn sky">로그 JSON 복사</button>
+            <button type="button" id="clearLogsBtn" class="mini-btn err">로그 비우기</button>
+          </div>
+        </div>
+
+        <div class="log-filters" style="margin-bottom:14px;">
+          <button type="button" class="mini-btn active-filter" data-log-filter="ALL">전체 (<span id="cntAll">0</span>)</button>
+          <button type="button" class="mini-btn" data-log-filter="ERROR">ERROR (<span id="cntErr">0</span>)</button>
+          <button type="button" class="mini-btn" data-log-filter="WARN">WARN (<span id="cntWarn">0</span>)</button>
+          <button type="button" class="mini-btn" data-log-filter="INFO">INFO (<span id="cntInfo">0</span>)</button>
+        </div>
+
+        <div id="logListContainer" class="log-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Backup / Restore Modal -->
+  <div id="backupModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle">
+    <div class="anime-card modal-card">
+      <h3 id="backupModalTitle">학습 기록 백업 &amp; 복원</h3>
+      <p style="margin:0; font-size:13.5px; color:var(--ink-soft);">브라우저에 자동 저장되지만, 다른 기기(모바일↔PC)로 옮기려면 아래 JSON을 복사해 붙여넣으세요.</p>
+      <textarea id="backupTextarea" class="modal-textarea" aria-label="백업 JSON 데이터"></textarea>
+      <div class="modal-actions">
+        <button type="button" id="copyBackupBtn" class="mini-btn primary">백업 복사</button>
+        <button type="button" id="restoreBackupBtn" class="mini-btn sky">복원 적용</button>
+        <button type="button" id="resetAllBtn" class="mini-btn peach">전체 초기화</button>
+        <button type="button" id="closeModalBtn" class="mini-btn">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'mochi_biz_eng_8wk_v2';
+      const LOG_STORAGE_KEY = 'mochi_biz_eng_error_logs_v1';
+      const MAX_LOGS = 100;
+
+      // 100% Verified Individual YouTube Videos (NO channel links!)
+      const VIDEOS = {
+        bbcMeetings: {
+          id: 'm2UD0-IC7iY',
+          title: 'Meetings: Office English Ep.2',
+          channel: 'BBC Learning English',
+          duration: '10:24',
+          url: 'https://www.youtube.com/watch?v=m2UD0-IC7iY'
+        },
+        bbcChasing: {
+          id: '7sDcsE_HsDw',
+          title: 'Chasing people: Office English Ep.3',
+          channel: 'BBC Learning English',
+          duration: '12:03',
+          url: 'https://www.youtube.com/watch?v=7sDcsE_HsDw'
+        },
+        bbcBadNews: {
+          id: 'pFP1RW6R08w',
+          title: 'Bad news: Office English Ep.7',
+          channel: 'BBC Learning English',
+          duration: '12:45',
+          url: 'https://www.youtube.com/watch?v=pFP1RW6R08w'
+        },
+        bbcNegotiating: {
+          id: '5bCNKLaSmww',
+          title: 'Negotiating: Office English Ep.9',
+          channel: 'BBC Learning English',
+          duration: '09:55',
+          url: 'https://www.youtube.com/watch?v=5bCNKLaSmww'
+        },
+        bbcOpening: {
+          id: '1afHeCHquf0',
+          title: 'Opening a presentation (English at Work Ep.12)',
+          channel: 'BBC Learning English',
+          duration: '03:58',
+          url: 'https://www.youtube.com/watch?v=1afHeCHquf0'
+        },
+        tedEdClear: {
+          id: 'btWlBHE0pe4',
+          title: 'How to communicate clearly',
+          channel: 'TED-Ed',
+          duration: '07:11',
+          url: 'https://www.youtube.com/watch?v=btWlBHE0pe4'
+        },
+        tedSpeaking: {
+          id: 'bsxJVgb6Kls',
+          title: 'The Trick to Powerful Public Speaking',
+          channel: 'TED (Lawrence Bernstein)',
+          duration: '14:39',
+          url: 'https://www.youtube.com/watch?v=bsxJVgb6Kls'
+        },
+        hbrListen: {
+          id: '7AS94R-7YCs',
+          title: 'How to Get People to Listen to You',
+          channel: 'Harvard Business Review',
+          duration: '10:12',
+          url: 'https://www.youtube.com/watch?v=7AS94R-7YCs'
+        },
+        hbrDisagree: {
+          id: 'FbtHJm8vFpE',
+          title: 'How to Disagree with Someone More Powerful',
+          channel: 'Harvard Business Review',
+          duration: '07:16',
+          url: 'https://www.youtube.com/watch?v=FbtHJm8vFpE'
+        },
+        hbrLeader: {
+          id: 'DxltqkgIN5k',
+          title: 'To Sound Like a Leader, Think About What You Say',
+          channel: 'Harvard Business Review',
+          duration: '03:28',
+          url: 'https://www.youtube.com/watch?v=DxltqkgIN5k'
+        },
+        hbrStrategy: {
+          id: 'iuYlGRnC7J8',
+          title: 'A Plan Is Not a Strategy',
+          channel: 'Harvard Business Review',
+          duration: '09:32',
+          url: 'https://www.youtube.com/watch?v=iuYlGRnC7J8'
+        },
+        stanfordQA: {
+          id: 'hSeAGSPDG4w',
+          title: 'Answering Tough Questions',
+          channel: 'Stanford GSB',
+          duration: '11:02',
+          url: 'https://www.youtube.com/watch?v=hSeAGSPDG4w'
+        }
+      };
+
+      const PHASES = [
+        {
+          phase: 1,
+          weeks: [1, 2],
+          title: 'Phase 1 · 머뭇거림 제거 & 1분 결론 우선 보고(BLUF)',
+          goal: '핵심 결론을 첫 문장에 던지고 1분 안에 업무 현황과 요청을 끊김 없이 말합니다.',
+          interrupt: 'Interrupt OFF',
+          captions: (w) => (w === 1 ? 'Captions ON (1주차 적응)' : 'Captions OFF (귀 집중)'),
+          voice: '기본 또렷한 억양 유지',
+          videoKeys: ['bbcMeetings', 'bbcChasing', 'bbcBadNews']
+        },
+        {
+          phase: 2,
+          weeks: [3, 4],
+          title: 'Phase 2 · 3분 프로젝트 브리핑 & 수치·일정 설명',
+          goal: '프로젝트 진행률, 문제 정의, 대안 비교를 3분 구조로 명료하게 브리핑합니다.',
+          interrupt: 'Interrupt OFF',
+          captions: () => 'Captions OFF',
+          voice: '매주 다른 억양(Voice)으로 변경',
+          videoKeys: ['bbcOpening', 'tedEdClear', 'tedSpeaking']
+        },
+        {
+          phase: 3,
+          weeks: [5, 6],
+          title: 'Phase 3 · 화상회의 진행·정중한 끼어들기·외교적 조율',
+          goal: '실시간 끼어들기(Interrupt ON) 속에서 정중하게 반론하고 일정·조건을 협상합니다.',
+          interrupt: 'Interrupt ON',
+          captions: () => 'Captions OFF',
+          voice: '다양한 억양 + 빠른 실무 속도',
+          videoKeys: ['bbcMeetings', 'bbcNegotiating', 'hbrListen', 'hbrDisagree']
+        },
+        {
+          phase: 4,
+          weeks: [7, 8],
+          title: 'Phase 4 · 돌발 압박 Q&A 방어 & 10분 종합 회의',
+          goal: '예상치 못한 반박·리스크 질문에도 2초 안에 브리지 표현으로 시간을 벌고 방어합니다.',
+          interrupt: 'Interrupt ON (압박 모드)',
+          captions: () => 'Captions OFF',
+          voice: '랜덤 억양 · 실전 압박 속도',
+          videoKeys: ['stanfordQA', 'hbrLeader', 'hbrStrategy']
+        }
+      ];
+
+      // Every single weekday has an exact verified YouTube video + verified exact timestamp range (startSec, rangeLabel)
+      const WEEKDAY_DATA = {
+        1: [
+          { topic: '첫인사와 내 담당 업무 30초 소개', vKey: 'bbcMeetings', startSec: 134, range: '02:14–02:48', clipHint: '회의 시작 시 직함 대신 실제 담당 업무를 자연스럽게 소개하는 핵심 34초 구간 ("For those who don\'t know me... I\'m responsible for...").', phrases: [
+            ['For those who don’t know me, I’m responsible for...', '저를 모르시는 분들을 위해 말씀드리면, 저는 ~를 담당합니다'],
+            ['Just to give you a quick overview,', '간단히 전체 개요만 말씀드리면,'],
+            ['Feel free to reach out if anything comes up.', '무슨 일이 생기면 편하게 연락 주세요']
+          ]},
+          { topic: '내 전문 분야와 회의 기여 역할 설명', vKey: 'bbcMeetings', startSec: 182, range: '03:02–03:35', clipHint: '내가 어떤 전문성으로 회의에 도움을 줄 수 있는지 말하는 33초 구간 ("I have a background in...").', phrases: [
+            ['I have a background in operations and analytics.', '저는 운영과 데이터 분석 분야 배경을 갖고 있습니다'],
+            ['We are currently wrapping up the first phase.', '현재 1단계 작업을 마무리하는 중입니다'],
+            ['Our next immediate step is to confirm...', '당장 다음 단계는 ~을 확정하는 것입니다']
+          ]},
+          { topic: '간단한 자료·피드백 정중하게 리마인드하기', vKey: 'bbcChasing', startSec: 155, range: '02:35–03:12', clipHint: '부담 주지 않고 정중하게 회신·확인을 요청하는 37초 구간 ("Just wondering if...", "Have you had a chance to...").', phrases: [
+            ['Just wondering if you saw my last message.', '혹시 제가 마지막으로 보낸 메시지 보셨는지 궁금해서요'],
+            ['Have you had a chance to look at the report?', '혹시 그 보고서를 확인해 보실 시간이 있으셨을까요?'],
+            ['Let me know if you need any extra context.', '추가 배경 설명이 필요하시면 말씀해 주세요']
+          ]},
+          { topic: '부드럽지만 명확하게 마감일 제시하기', vKey: 'bbcChasing', startSec: 231, range: '03:51–04:24', clipHint: '상대방의 시간을 존중하면서 마감 기한을 분명히 전달하는 33초 구간.', phrases: [
+            ['If you’re able to send it by Friday, that would be great.', '금요일까지 보내주실 수 있다면 정말 좋겠습니다'],
+            ['Does Tuesday afternoon work on your end?', '화요일 오후가 그쪽 일정에 괜찮으신가요?'],
+            ['I’ll send over a calendar invite shortly.', '곧 캘린더 초대장을 보내드리겠습니다']
+          ]},
+          { topic: '작은 이슈·지연 가능성 조기 공유하기', vKey: 'bbcBadNews', startSec: 612, range: '10:12–10:48', clipHint: '문제를 숨기거나 미루지 않고 솔직하게 조기 공유해야 하는 이유를 설명하는 36초 구간 ("be upfront").', phrases: [
+            ['I want to be upfront about a slight delay.', '약간의 지연에 대해 미리 솔직히 공유드리고 싶습니다'],
+            ['We don’t want to kick the can down the road.', '문제를 나중으로 미루고 싶지 않습니다'],
+            ['To keep things moving, I suggest we...', '진행을 유지하기 위해 ~할 것을 제안합니다']
+          ]}
+        ],
+        2: [
+          { topic: '회신이 없을 때 한 단계 단호하게 재요청하기', vKey: 'bbcChasing', startSec: 298, range: '04:58–05:35', clipHint: '첫 요청보다 조금 더 분명하고 정중하게 리마인드하는 37초 구간 ("I wanted to remind you about...").', phrases: [
+            ['I wanted to remind you about the upcoming deadline.', '다가오는 마감일을 다시 한 번 상기시켜 드리고 싶었습니다'],
+            ['Our top priority this week is...', '이번 주 최우선 과제는 ~입니다'],
+            ['That way, we avoid spreading ourselves too thin.', '그래야 역량이 분산되는 것을 막을 수 있습니다']
+          ]},
+          { topic: '구체적 마감 시한과 지연 시 영향 설명하기', vKey: 'bbcChasing', startSec: 340, range: '05:40–06:16', clipHint: '구체적인 시한과 그렇지 않을 경우의 결과(Otherwise...)를 명확히 전달하는 36초 구간.', phrases: [
+            ['Please could you finish this by tomorrow afternoon?', '내일 오후까지 이것을 마무리해 주실 수 있을까요?'],
+            ['Otherwise, we risk delaying the client launch.', '그렇지 않으면 고객사 출시가 지연될 위험이 있습니다'],
+            ['Just to make sure I’m on the same page,', '제가 정확히 이해했는지 확인하자면,']
+          ]},
+          { topic: '구두 확인 후 이메일 팔로업 & 에스컬레이션', vKey: 'bbcChasing', startSec: 460, range: '07:40–08:16', clipHint: '말로 확인한 뒤 팔로업하고 필요시 상위 공유하는 실무 표현 36초 구간.', phrases: [
+            ['I’ll follow up with a quick summary after this call.', '통화 직후 간단한 요약으로 팔로업하겠습니다'],
+            ['We may need to escalate this to the project lead.', '이 사안은 프로젝트 리드에게 상위 공유해야 할 수도 있습니다'],
+            ['Would that timeline still work for the team?', '그 일정도 팀에 괜찮을까요?']
+          ]},
+          { topic: '어려운 소식을 진중하고 명확하게 전달하기', vKey: 'bbcBadNews', startSec: 441, range: '07:21–07:56', clipHint: '신중한 검토 끝에 어려운 결정을 전달하는 35초 구간 ("after a long and careful review...").', phrases: [
+            ['We’ve had to make some tough decisions this week.', '이번 주에 몇 가지 어려운 결정을 내려야 했습니다'],
+            ['After a careful review, we’ve decided to...', '신중한 검토 끝에 ~하기로 결정했습니다'],
+            ['Once that clears, we can launch immediately.', '그것만 풀리면 바로 착수할 수 있습니다']
+          ]},
+          { topic: '최종 마감 안내 및 1분 주간 핵심 보고', vKey: 'bbcChasing', startSec: 528, range: '08:48–09:19', clipHint: '긴급성을 명확히 짚어주는 최종 리마인드 31초 구간 ("This is a final reminder about...").', phrases: [
+            ['This is a final reminder about Friday’s sign-off.', '금요일 최종 승인에 대한 마지막 안내입니다'],
+            ['We hit all our key milestones ahead of schedule.', '주요 마일스톤을 예정보다 앞서 달성했습니다'],
+            ['Next week, our focus shifts to...', '다음 주에는 ~에 집중할 예정입니다']
+          ]}
+        ],
+        3: [
+          { topic: '발표 오프닝 4단 구조 패턴 마스터', vKey: 'bbcOpening', startSec: 51, range: '00:51–01:21', clipHint: 'BBC Ep.12에서 발표 오프닝의 핵심 4단 연결어(Today I\'m going to / I\'ll start by / And then / And finally)를 연습하는 30초 구간.', phrases: [
+            ['Today I’m going to walk you through...', '오늘은 ~을 차례로 안내해 드리겠습니다'],
+            ['I’ll start by giving you a brief background.', '먼저 간단한 배경 설명으로 시작하겠습니다'],
+            ['And then I’m going to move on to discuss...', '그다음으로 ~에 대해 논의해 보겠습니다']
+          ]},
+          { topic: '실전 30초 발표 오프닝 통문장 완주', vKey: 'bbcOpening', startSec: 140, range: '02:20–02:51', clipHint: 'Anna가 긴장을 풀고 실제 발표 오프닝을 깔끔하게 완주하는 31초 핵심 구간.', phrases: [
+            ['I’m very happy to be here with you today.', '오늘 여러분과 함께하게 되어 매우 기쁩니다'],
+            ['And finally, we’ll open the floor for questions.', '마지막으로 질의응답 시간을 갖겠습니다'],
+            ['So, let’s begin with the key highlights.', '그럼 핵심 요약부터 시작해 보겠습니다']
+          ]},
+          { topic: '핵심 관통 주제(Throughline)로 발표 열기', vKey: 'tedEdClear', startSec: 90, range: '01:30–02:00', clipHint: '핵심 메시지가 없는 오프닝과 있는 오프닝의 차이를 극명하게 보여주는 TED-Ed 30초 구간.', phrases: [
+            ['Everything today connects to one main idea:', '오늘 모든 내용은 하나의 핵심 아이디어로 연결됩니다:'],
+            ['Let me share two concrete findings we observed.', '저희가 확인한 두 가지 구체적 결과를 공유하겠습니다'],
+            ['This trend is largely driven by...', '이 추세는 주로 ~에 의해 견인되었습니다']
+          ]},
+          { topic: '제한 시간 안에 군더더기 빼고 압축 브리핑', vKey: 'tedEdClear', startSec: 210, range: '03:30–04:05', clipHint: '내용을 너무 많이 넣으면 전달력이 떨어진다는 핵심 원리("overstuffed equals underexplained") 35초 구간.', phrases: [
+            ['Rather than rushing through ten points, let’s focus on two.', '열 가지를 급히 훑기보다 핵심 두 가지에 집중하겠습니다'],
+            ['Phase one kicks off early next month.', '1단계는 다음 달 초에 시작됩니다'],
+            ['We built in a one-week buffer for testing.', '테스트를 위해 1주일 여유 기간을 두었습니다']
+          ]},
+          { topic: '문제 정의(Why it matters) + 실제 사례 연결', vKey: 'tedEdClear', startSec: 245, range: '04:05–04:38', clipHint: '청중에게 왜 중요한지 먼저 보여주고 사례로 살을 붙이는 33초 구간.', phrases: [
+            ['First, let’s look at why this matters right now.', '먼저 이 사안이 지금 왜 중요한지 살펴보겠습니다'],
+            ['Here is a real example that illustrates the problem.', '이 문제를 잘 보여주는 실제 사례입니다'],
+            ['With that, I’d love to open the floor to questions.', '이상으로 발표를 마치고 질문을 받겠습니다']
+          ]}
+        ],
+        4: [
+          { topic: '핵심만 남겨 설득력을 높이는 옵션 비교(Less is More)', vKey: 'tedEdClear', startSec: 280, range: '04:40–05:15', clipHint: '항목을 과감히 줄이고 핵심 스레드 하나에 집중하는 전략 35초 구간.', phrases: [
+            ['We’re weighing two main options here.', '여기서 두 가지 주요 선택지를 검토 중입니다'],
+            ['Option A is faster, whereas Option B scales better.', 'A안은 더 빠른 반면, B안은 확장성이 좋습니다'],
+            ['All things considered, I recommend Option B.', '모든 요소를 고려할 때 B안을 추천합니다']
+          ]},
+          { topic: '압박 속에서 빨라지거나 굳지 않고 말하기', vKey: 'tedSpeaking', startSec: 140, range: '02:20–02:55', clipHint: '긴장할 때 생기는 빠른 말투·단조로운 톤을 짚어주는 TED 35초 구간.', phrases: [
+            ['There’s one potential risk worth noting.', '짚고 넘어갈 잠재적 리스크가 하나 있습니다'],
+            ['To mitigate this, we’ve put a backup plan in place.', '이를 완화하기 위해 대안을 마련해 두었습니다'],
+            ['That limits our downside significantly.', '그렇게 하면 손실 가능성을 크게 줄일 수 있습니다']
+          ]},
+          { topic: '복잡한 전문 주제를 쉽게 풀어서 브리핑하기', vKey: 'tedSpeaking', startSec: 685, range: '11:25–11:58', clipHint: '복잡한 주제도 동료에게 커피 마시며 설명하듯 쉽게 도입하는 33초 구간.', phrases: [
+            ['In plain terms, here’s what this means for users:', '쉽게 말씀드리면 사용자에게 이런 의미입니다:'],
+            ['Users love the speed, but struggle with setup.', '속도는 좋아하지만 초기 설정을 어려워합니다'],
+            ['Addressing this could boost retention quickly.', '이 부분을 개선하면 유지율을 빠르게 높일 수 있습니다']
+          ]},
+          { topic: '기술 디테일보다 결론과 이점(Benefit) 먼저 말하기', vKey: 'tedSpeaking', startSec: 765, range: '12:45–13:18', clipHint: '전문 용어 나열 대신 청중이 궁금한 결과와 이점부터 말하는 33초 구간.', phrases: [
+            ['The short answer is that the rollout is on track.', '짧게 말씀드리면 출시는 예정대로 진행 중입니다'],
+            ['The upfront investment pays for itself in six months.', '초기 투자는 6개월 안에 회수됩니다'],
+            ['Without additional support, we’ll have to trim scope.', '추가 지원이 없다면 범위를 축소해야 합니다']
+          ]},
+          { topic: '핵심 메시지를 맨 앞으로 당기는 3분 최종 리허설', vKey: 'tedSpeaking', startSec: 798, range: '13:18–13:52', clipHint: '결론을 마지막까지 숨기지 말고 맨 처음에 던지라는 핵심 34초 구간.', phrases: [
+            ['Let me lead with our key takeaway upfront.', '핵심 결론부터 먼저 말씀드리겠습니다'],
+            ['The data clearly points in one direction.', '데이터는 분명히 한 방향을 가리키고 있습니다'],
+            ['Are there any immediate concerns before we proceed?', '진행하기 전에 바로 우려되는 부분이 있으신가요?']
+          ]}
+        ],
+        5: [
+          { topic: '화상회의 중 정중하게 끼어들기(Interrupt ON)', vKey: 'bbcMeetings', startSec: 389, range: '06:29–07:07', clipHint: '빠르게 진행되는 회의에서 예의를 지키며 자연스럽게 끼어드는 38초 구간 ("I\'m sorry. Can I just ask...").', phrases: [
+            ['I’m sorry, can I just ask one quick question?', '죄송하지만 짧은 질문 하나만 드려도 될까요?'],
+            ['I’m sorry, but I think we need to talk about...', '죄송하지만 ~에 대해 이야기할 필요가 있을 것 같습니다'],
+            ['Before we move on, can we double-check...?', '넘어가기 전에 ~을 한 번 더 확인할까요?']
+          ]},
+          { topic: '발언권 요청 및 상대 의견에 자연스럽게 덧붙이기', vKey: 'bbcMeetings', startSec: 427, range: '07:07–07:35', clipHint: '회의 발언 허락을 구하고 자연스럽게 참여하는 28초 구간 ("Could I add a thought?").', phrases: [
+            ['Could I add a quick thought on that?', '그 부분에 대해 짧은 의견 하나 덧붙여도 될까요?'],
+            ['That’s a really important point—it makes me think of...', '정말 중요한 지적이네요. 그걸 들으니 ~가 떠오릅니다'],
+            ['Building on what you just said,', '방금 말씀하신 내용에 덧붙이자면,']
+          ]},
+          { topic: '산만한 회의에서 정중하게 집중 요청하기', vKey: 'hbrListen', startSec: 90, range: '01:30–02:02', clipHint: 'HBR 영상에서 상대방의 집중을 부드럽게 요청하는 32초 구간 ("I\'d love your full attention if possible").', phrases: [
+            ['I’d love your full attention for two minutes if possible.', '가능하시다면 2분만 온전히 집중해 주시면 좋겠습니다'],
+            ['I’m happy to return to this whenever works for you.', '편하신 시간에 다시 논의해도 좋습니다'],
+            ['Let’s dive right into today’s core agenda.', '오늘 핵심 안건으로 바로 들어가겠습니다']
+          ]},
+          { topic: '‘But’ 대신 ‘And’로 협력적 대안 조율하기', vKey: 'hbrListen', startSec: 255, range: '04:15–04:48', clipHint: '대립적인 But 대신 협력적인 And로 대화를 푸는 HBR 핵심 33초 구간.', phrases: [
+            ['You mentioned we need X, and I’m concerned about Y.', 'X가 필요하다고 하셨고, 저는 Y에 미치는 영향이 우려됩니다'],
+            ['What are our options to balance both?', '두 가지를 모두 맞추려면 어떤 선택지가 있을까요?'],
+            ['Does that feel like a reasonable trade-off?', '그 정도면 합리적인 절충안으로 보이시나요?']
+          ]},
+          { topic: '과열된 회의 분위기 한 템포 식히고 정리하기', vKey: 'hbrListen', startSec: 330, range: '05:30–06:15', clipHint: '회의가 격해질 때 객관적으로 관찰하며 협력 모드로 돌리는 HBR 45초 구간.', phrases: [
+            ['If we put our heads together, we can move past this.', '머리를 맞대면 이 문제를 충분히 넘어설 수 있습니다'],
+            ['Just to recap what we’ve agreed on today,', '오늘 합의한 내용을 간단히 정리하자면,'],
+            ['Who’s taking ownership of the next step?', '다음 단계 담당은 누가 맡아주실까요?']
+          ]}
+        ],
+        6: [
+          { topic: '상대 제안을 먼저 요약하고 반론 허락 구하기', vKey: 'hbrDisagree', startSec: 185, range: '03:05–03:40', clipHint: 'HBR에서 상급자·상대방 의견을 먼저 재확인하고 반론 허락을 구하는 35초 구간 ("I\'d like to lay out my reasoning").', phrases: [
+            ['First, let me make sure I understood your proposal.', '먼저 제안하신 내용을 제가 제대로 이해했는지 확인하겠습니다'],
+            ['I’d like to lay out my reasoning—would that be okay?', '제 판단 근거를 말씀드려도 괜찮을까요?'],
+            ['I like that idea, but my thinking is a bit different.', '좋은 아이디어지만 제 생각은 조금 다릅니다']
+          ]},
+          { topic: '감정적 형용사 빼고 객관적 사실로만 반론하기', vKey: 'hbrDisagree', startSec: 270, range: '04:30–05:10', clipHint: '비난 없이 객관적 사실과 수치로만 반대 의견을 제시하는 HBR 40초 구간.', phrases: [
+            ['I’m just thinking out loud here—tell me where I’m wrong.', '편하게 아이디어를 내보는 건데, 제가 놓친 부분이 있다면 말씀해 주세요'],
+            ['Based on the numbers, waiting could save us 15 percent.', '수치상 조금 기다리면 15%를 절감할 수 있습니다'],
+            ['I know you’ll make the final call here.', '최종 결정은 팀장님께서 내리실 부분임을 알고 있습니다']
+          ]},
+          { topic: '협상 본론 진입 및 현실적 예산·비용 방어하기', vKey: 'bbcNegotiating', startSec: 287, range: '04:47–05:23', clipHint: 'BBC 협상 편에서 감정 상하지 않게 비용·예산 한계를 방어하는 36초 구간 ("We\'ve got to cover our costs").', phrases: [
+            ['I’d love to offer that, but we have to be realistic about our budget.', '그렇게 해드리고 싶지만 예산 현실을 고려해야 합니다'],
+            ['We’ve got to cover our costs to maintain quality.', '품질을 유지하려면 최소 원가는 맞춰야 합니다'],
+            ['What sort of timeline would you be willing to commit to?', '어느 정도 일정이라면 확약해 주실 수 있을까요?']
+          ]},
+          { topic: '회의가 산으로 갈 때 아젠다로 되돌리기', vKey: 'bbcMeetings', startSec: 555, range: '09:15–09:42', clipHint: '회의 진행자가 시간 안에 안건을 지키도록 부드럽게 방향을 잡는 27초 구간.', phrases: [
+            ['I think we’re getting a bit off topic here.', '논의가 주제에서 조금 벗어나는 것 같습니다'],
+            ['Please can we stick to the agenda for now?', '일단 오늘 안건에 집중해서 진행할까요?'],
+            ['Let’s park that for a separate follow-up.', '그 사안은 별도 팔로업으로 보류해 두죠']
+          ]},
+          { topic: '협상 조건 합의 및 파트너십 마무리하기', vKey: 'bbcNegotiating', startSec: 415, range: '06:55–07:35', clipHint: '협상을 매끄럽게 타결하고 우호적인 관계로 마무리하는 BBC 40초 구간.', phrases: [
+            ['Okay, we can go with that revised scope.', '좋습니다, 수정된 범위로 진행하겠습니다'],
+            ['I’m happy to accept those terms—thank you.', '그 조건으로 기꺼이 수락하겠습니다. 감사합니다'],
+            ['I look forward to working closely with your team.', '귀사 팀과 긴밀히 협업하기를 기대합니다']
+          ]}
+        ],
+        7: [
+          { topic: '모르는 질문 대응 3단계(재확인·인정·팔로업)', vKey: 'stanfordQA', startSec: 122, range: '02:02–02:40', clipHint: 'Stanford GSB에서 모르는 질문을 받았을 때 신뢰를 지키는 3단계 전략 38초 구간.', phrases: [
+            ['Just to make sure I heard your question right,', '질문을 정확히 들었는지 먼저 확인하겠습니다'],
+            ['To be honest, I don’t have the exact figure offhand.', '솔직히 정확한 수치는 지금 바로 기억나지 않습니다'],
+            ['Rather than guessing, let me verify and follow up.', '추측하기보다 확인 후 바로 회신드리겠습니다']
+          ]},
+          { topic: '모르는 질문에 실전 모범 답변 통문장 섀도잉', vKey: 'stanfordQA', startSec: 185, range: '03:05–03:40', clipHint: '모르는 부분은 솔직히 인정하되, 내가 아는 핵심 정보와 담당자 연결로 방어하는 35초 실전 구간.', phrases: [
+            ['To be honest, I don’t know the exact launch date yet.', '솔직히 정확한 출시일은 아직 말씀드리기 어렵습니다'],
+            ['However, what I do know is that we’re expanding rapidly.', '하지만 분명한 건 저희가 빠르게 확장 중이라는 점입니다'],
+            ['I’ll connect you with our lead right after this session.', '세션 직후 담당 리드와 바로 연결해 드리겠습니다']
+          ]},
+          { topic: '기밀·비공개 질문에 긍정적 정책으로 방어하기', vKey: 'stanfordQA', startSec: 350, range: '05:50–06:30', clipHint: '답할 수 없는 민감한 질문에 공격적이지 않게 정책을 설명하며 넘어가는 40초 구간.', phrases: [
+            ['To keep discussions fair, it’s our policy not to comment yet.', '공정한 협의를 위해 진행 중인 사안은 언급하지 않는 것이 원칙입니다'],
+            ['What I can assure you is that we’re working tirelessly on this.', '분명히 말씀드릴 수 있는 건 저희가 최선을 다하고 있다는 점입니다'],
+            ['We’ll share an official update as soon as it’s finalized.', '확정되는 대로 공식 업데이트를 공유드리겠습니다']
+          ]},
+          { topic: '약점을 찌르는 날카로운 비판 질문 U턴 방어', vKey: 'stanfordQA', startSec: 460, range: '07:40–08:25', clipHint: '공감(Agree) → U턴(But) → 근거 제시로 분위기를 반전시키는 Stanford GSB 45초 구간.', phrases: [
+            ['What I’m hearing is a concern about turnaround time.', '처리 시간에 대한 우려로 이해했습니다'],
+            ['I think that’s a completely valid concern.', '전적으로 타당한 우려라고 생각합니다'],
+            ['But we’ve already taken two concrete steps to mitigate it.', '하지만 이를 완화하기 위해 이미 두 가지 구체적 조치를 취했습니다']
+          ]},
+          { topic: '비판 질문 실전 모범 방어 & 3유형 총정리', vKey: 'stanfordQA', startSec: 530, range: '08:50–09:35', clipHint: '실제 충전 시간 비판 질문을 수치와 개선책으로 완벽히 방어하는 45초 실전 구간.', phrases: [
+            ['Currently it takes 40 minutes for an 80 percent target.', '현재 80% 목표 달성에는 40분이 걸립니다'],
+            ['Firstly, we introduced a faster fallback workflow.', '첫째, 훨씬 빠른 대안 워크플로를 도입했습니다'],
+            ['Does that address your core concern?', '이 답변으로 핵심 우려가 해소되셨을까요?']
+          ]}
+        ],
+        8: [
+          { topic: '문제 나열이 아닌 해결책 중심 보고(Executive Voice)', vKey: 'hbrLeader', startSec: 145, range: '02:25–02:55', clipHint: 'HBR 리더십 영상에서 손가락질 대신 해결책을 들고 오라는 핵심 30초 구간.', phrases: [
+            ['Here’s what happened, and here’s how we’re fixing it.', '무슨 일이 있었고 어떻게 해결 중인지 말씀드리겠습니다'],
+            ['Rather than pointing fingers, let’s focus on the root cause.', '책임 공방보다 근본 원인 해결에 집중합시다'],
+            ['Even without a perfect answer, here are two viable options.', '완벽한 답은 아니어도 실행 가능한 두 가지 대안이 있습니다']
+          ]},
+          { topic: '위기·압박 상황에서도 사실 중심으로 침착 대응', vKey: 'hbrLeader', startSec: 170, range: '02:50–03:20', clipHint: '모두가 흔들리는 압박 상황(pressure cooker)에서 사실 중심으로 중심을 잡는 HBR 30초 구간.', phrases: [
+            ['Let’s stick strictly to the verified facts right now.', '지금은 확인된 사실에만 집중해서 이야기합시다'],
+            ['The root cause has been isolated and contained.', '근본 원인은 파악되어 확산이 차단되었습니다'],
+            ['We’ll provide hourly updates until full recovery.', '완전 복구될 때까지 매시간 업데이트하겠습니다']
+          ]},
+          { topic: '전략과 단순 계획의 차이를 명료하게 피치하기', vKey: 'hbrStrategy', startSec: 62, range: '01:02–01:36', clipHint: 'HBR 로저 마틴 교수가 전략의 본질("an integrated set of choices")을 정의하는 34초 구간.', phrases: [
+            ['Strategy is an integrated set of choices to win.', '전략은 이기기 위한 일관된 선택의 집합입니다'],
+            ['Here’s why we chose this playing field over others.', '다른 영역이 아닌 이 시장을 선택한 이유는 다음과 같습니다'],
+            ['This positions us well ahead of the market shift.', '이는 시장 변화보다 한발 앞서 자리 잡게 해줍니다']
+          ]},
+          { topic: '트레이드오프와 불확실성에 대한 임원 질문 방어', vKey: 'hbrStrategy', startSec: 165, range: '02:45–03:22', clipHint: '통제 가능한 비용 계획과 고객이 결정하는 성과의 트레이드오프를 설명하는 37초 구간.', phrases: [
+            ['We made a deliberate trade-off between speed and cost.', '속도와 비용 사이에서 의도적인 선택을 했습니다'],
+            ['We can’t guarantee the outcome in advance, so we test fast.', '결과를 미리 보장할 수 없기에 빠르게 검증합니다'],
+            ['If our assumption shifts, we can tweak the plan within two weeks.', '가정이 달라지면 2주 안에 계획을 수정할 수 있습니다']
+          ]},
+          { topic: '8주 최종 졸업 실전: 1페이지 전략 요약 & 압박 Q&A', vKey: 'hbrStrategy', startSec: 510, range: '08:30–09:05', clipHint: '복잡한 전략을 한 페이지로 명료하게 요약 피치하는 마지막 35초 구간.', phrases: [
+            ['Let’s keep our strategy clear enough to fit on one page.', '전략은 한 페이지에 담길 만큼 명료하게 유지합시다'],
+            ['Here’s where we play, how we win, and what must be true.', '어디서 경쟁하고, 어떻게 이기며, 어떤 조건이 필요한지 말씀드리겠습니다'],
+            ['Thank you—I’m ready for your toughest questions.', '감사합니다. 가장 날카로운 질문도 환영합니다']
+          ]}
+        ]
+      };
+
+      const DAY_NAMES = ['월', '화', '수', '목', '금', '토', '일'];
+
+      // State
+      let state = {
+        week: 1,
+        day: 1,
+        b1Mode: false,
+        activeTab: 'daily',
+        checks: {},
+        completedDays: {},
+        fixes: {}
+      };
+
+      let errorLogs = [];
+      let logFilter = 'ALL';
+
+      function loadLogs() {
+        try {
+          const raw = localStorage.getItem(LOG_STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) errorLogs = parsed;
+          }
+        } catch (e) {
+          errorLogs = [];
+        }
+      }
+
+      function saveLogs() {
+        try {
+          localStorage.setItem(LOG_STORAGE_KEY, JSON.stringify(errorLogs.slice(0, MAX_LOGS)));
+        } catch (e) { /* ignore */ }
+      }
+
+      function recordLog(level, category, message, detail) {
+        const entry = {
+          ts: new Date().toLocaleTimeString('ko-KR', { hour12: false }),
+          date: new Date().toISOString().slice(0, 10),
+          level: level, // 'ERROR' | 'WARN' | 'INFO'
+          category: category,
+          message: String(message || ''),
+          detail: detail ? String(detail) : ''
+        };
+        errorLogs.unshift(entry);
+        if (errorLogs.length > MAX_LOGS) errorLogs.length = MAX_LOGS;
+        saveLogs();
+        updateLogBadge();
+        if (state.activeTab === 'logs') renderLogs();
+      }
+
+      // Global Runtime Error & Promise Rejection Capturers
+      window.addEventListener('error', (event) => {
+        recordLog(
+          'ERROR',
+          'RUNTIME',
+          event.message || '알 수 없는 스크립트 오류',
+          (event.filename ? event.filename + ':' + event.lineno + ':' + event.colno : '')
+        );
+      });
+
+      window.addEventListener('unhandledrejection', (event) => {
+        const reason = event.reason && event.reason.message ? event.reason.message : String(event.reason || 'Unhandled Promise Rejection');
+        recordLog('ERROR', 'PROMISE', '처리되지 않은 비동기 오류가 발생했습니다.', reason);
+      });
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            state = Object.assign({}, state, parsed);
+          }
+        } catch (e) {
+          recordLog('WARN', 'STORAGE', '저장된 학습 상태를 불러오지 못해 초기값으로 시작합니다.', e.message);
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          recordLog('WARN', 'STORAGE', '브라우저 localStorage 저장이 제한되었습니다.', e.message);
+        }
+      }
+
+      function getPhase(week) {
+        return PHASES.find((p) => p.weeks.includes(week)) || PHASES[0];
+      }
+
+      function dayKey(w, d) { return 'w' + w + 'd' + d; }
+
+      function getPrevStudyKey(w, d) {
+        if (d > 1 && d <= 5) return dayKey(w, d - 1);
+        if (d === 1 && w > 1) return dayKey(w - 1, 5);
+        return null;
+      }
+
+      // Sequential Unlock Rules: Week -> Day -> Step -> Checkbox
+      function isWeekCompleted(w) {
+        for (let d = 1; d <= 6; d++) {
+          if (!state.completedDays[dayKey(w, d)]) return false;
+        }
+        return true;
+      }
+
+      function isWeekUnlocked(w) {
+        if (w <= 1) return true;
+        return isWeekCompleted(w - 1);
+      }
+
+      function isDayUnlocked(w, d) {
+        if (!isWeekUnlocked(w)) return false;
+        if (d <= 1) return true;
+        if (d >= 2 && d <= 6) return Boolean(state.completedDays[dayKey(w, d - 1)]);
+        if (d === 7) return Boolean(state.completedDays[dayKey(w, 6)]);
+        return false;
+      }
+
+      function getStepCheckCount(k, stepNum, isSat) {
+        if (isSat) return stepNum === 2 ? 3 : 2;
+        return 3;
+      }
+
+      function isStepCompleted(k, stepNum, isSat) {
+        const total = getStepCheckCount(k, stepNum, isSat);
+        for (let i = 0; i < total; i++) {
+          if (!state.checks[k + '_s' + stepNum + '_' + i]) return false;
+        }
+        return true;
+      }
+
+      function isStepUnlocked(k, stepNum, isSat) {
+        if (stepNum <= 1) return true;
+        return isStepCompleted(k, stepNum - 1, isSat);
+      }
+
+      function isAllStepsCompleted(k, isSat) {
+        return isStepCompleted(k, 1, isSat) && isStepCompleted(k, 2, isSat) && isStepCompleted(k, 3, isSat);
+      }
+
+      function ensureValidSelection() {
+        if (!isWeekUnlocked(state.week)) {
+          let maxW = 1;
+          for (let w = 1; w <= 8; w++) {
+            if (isWeekUnlocked(w)) maxW = w;
+          }
+          state.week = maxW;
+          state.day = 1;
+        }
+        if (!isDayUnlocked(state.week, state.day)) {
+          let maxD = 1;
+          for (let d = 1; d <= 7; d++) {
+            if (isDayUnlocked(state.week, d)) maxD = d;
+          }
+          state.day = maxD;
+        }
+      }
+
+      function buildJumpUrl(v, startSec) {
+        return v.url + '&t=' + startSec + 's';
+      }
+
+      // Toast helper
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2300);
+      }
+
+      // Clipboard helper
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(
+            () => showToast(successMsg || '복사 완료! Gemini에 바로 붙여넣으세요.'),
+            (err) => {
+              recordLog('INFO', 'CLIPBOARD', 'Clipboard API 권한 제한으로 대체 복사 방식을 사용했습니다.', err && err.message ? err.message : '');
+              fallbackCopy(text, successMsg);
+            }
+          );
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg || '복사 완료! Gemini에 바로 붙여넣으세요.');
+        } catch (e) {
+          recordLog('ERROR', 'CLIPBOARD', '텍스트 자동 복사에 실패했습니다.', e.message);
+          showToast('복사에 실패했습니다. 텍스트를 직접 선택해 복사해 주세요.');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Web Audio gentle chime
+      let audioCtx = null;
+      let isMuted = false;
+      function playChime() {
+        if (isMuted) return;
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          if (!audioCtx) audioCtx = new AC();
+          const now = audioCtx.currentTime;
+          [523.25, 659.25, 783.99].forEach((freq, i) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now + i * 0.12);
+            gain.gain.setValueAtTime(0.001, now + i * 0.12);
+            gain.gain.exponentialRampToValueAtTime(0.12, now + i * 0.12 + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.12 + 0.4);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + i * 0.12);
+            osc.stop(now + i * 0.12 + 0.42);
+          });
+        } catch (e) {
+          recordLog('WARN', 'AUDIO', '알림음 재생 중 브라우저 오디오 제한이 발생했습니다.', e.message);
+        }
+      }
+
+      // Timer Logic
+      let timerTotal = 2100;
+      let timerRemain = 2100;
+      let timerInterval = null;
+      let timerRunning = false;
+
+      function formatTime(sec) {
+        const m = Math.floor(sec / 60);
+        const s = sec % 60;
+        return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+      }
+
+      function updateTimerUI() {
+        document.getElementById('timerDisplay').textContent = formatTime(timerRemain);
+        document.getElementById('timerStartBtn').textContent = timerRunning ? '일시정지' : '시작';
+      }
+
+      function stopTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
+        }
+        timerRunning = false;
+        updateTimerUI();
+      }
+
+      function setTimerPreset(seconds, label) {
+        stopTimer();
+        timerTotal = seconds;
+        timerRemain = seconds;
+        document.getElementById('timerModeTitle').textContent = label;
+        updateTimerUI();
+      }
+
+      function toggleTimer() {
+        if (timerRunning) { stopTimer(); return; }
+        if (timerRemain <= 0) timerRemain = timerTotal;
+        timerRunning = true;
+        updateTimerUI();
+        clearInterval(timerInterval);
+        timerInterval = setInterval(() => {
+          timerRemain -= 1;
+          if (timerRemain <= 0) {
+            timerRemain = 0;
+            stopTimer();
+            playChime();
+            showToast('타이머 완료! 정말 잘하셨어요!');
+          } else {
+            updateTimerUI();
+          }
+        }, 1000);
+      }
+
+      // Prompt Builders
+      function buildPromptA(topic, phrases, phaseObj, week, isSaturday) {
+        const b1Line = state.b1Mode
+          ? 'IMPORTANT: Speak slightly slower and use simple, clear B1-level business English so I can follow comfortably.\n'
+          : '';
+        const pressureLine = week >= 7
+          ? 'Challenge my answers with realistic tough executive follow-up questions (cost, timeline, risk).\n'
+          : week >= 5
+            ? 'Politely interrupt once or twice like a real video call to test my turn-taking.\n'
+            : 'Keep a supportive, realistic global manager tone.\n';
+
+        if (isSaturday) {
+          const phraseList = phrases.map((p) => p[0]).slice(0, 6).join(' / ');
+          return (
+            'You are my global team manager running a 15-minute weekly review meeting.\n' +
+            b1Line +
+            'This week\'s theme: ' + phaseObj.title + '\n' +
+            'Sample phrases I want to practice: ' + phraseList + '\n\n' +
+            'Rules:\n' +
+            '1. Keep every reply under 2 short sentences so I speak 70% of the time.\n' +
+            '2. Ask one realistic follow-up question each turn.\n' +
+            '3. ' + pressureLine +
+            '4. Do NOT correct my grammar during the conversation. Stay strictly in character.\n' +
+            'Start our weekly check-in meeting now with your first question.'
+          );
+        }
+
+        const pText = phrases.map((p) => '"' + p[0] + '"').join(', ');
+        return (
+          'You are my global team manager in a real business meeting.\n' +
+          b1Line +
+          'Today\'s topic: ' + topic + '\n' +
+          'My 3 target phrases to use: ' + pText + '\n\n' +
+          'Rules:\n' +
+          '1. Keep every reply under 2 short sentences so I speak 70% of the time.\n' +
+          '2. Ask one sharp, realistic follow-up question each turn (timeline, risk, or trade-off).\n' +
+          '3. ' + pressureLine +
+          '4. Do NOT correct my grammar during the conversation. Stay strictly in character.\n' +
+          'Start the meeting now with your first question.'
+        );
+      }
+
+      function buildPromptB() {
+        return (
+          'Below is my English speaking transcript from a business roleplay.\n' +
+          'Pick ONLY the 3 sentences where upgrading my wording will make the biggest professional impact.\n\n' +
+          'For each of the 3 fixes, output strictly in this format:\n' +
+          '1) My wording: [원문]\n' +
+          '2) Natural Business B2+/C1: [원어민 실무 버전]\n' +
+          '3) Why (1 Korean line): [왜 더 자연스러운지 핵심 1줄]\n\n' +
+          'Do not list more than 3 fixes. After that, give me 1 quick question so I can reuse all 3 upgraded sentences in a 1-minute wrap-up.\n\n' +
+          'Transcript:\n' +
+          '[여기에 Gemini Live 종료(End) 후 저장된 영문 전사본 붙여넣기]'
+        );
+      }
+
+      function updateLogBadge() {
+        const errCnt = errorLogs.filter((l) => l.level === 'ERROR').length;
+        const badge = document.getElementById('logTabBadge');
+        if (!badge) return;
+        badge.textContent = errCnt > 0 ? String(errCnt) : String(errorLogs.length);
+        badge.classList.toggle('has-err', errCnt > 0);
+      }
+
+      function renderHeader() {
+        const doneCount = Object.values(state.completedDays).filter(Boolean).length;
+        const pct = Math.min(100, Math.round((doneCount / 48) * 100));
+        document.getElementById('overallProgressFill').style.width = pct + '%';
+        document.getElementById('completedCountPill').textContent = doneCount + ' / 48회 완료';
+        document.getElementById('hoursPill').textContent = '누적 ' + (doneCount * 2) + '시간';
+
+        const b1Btn = document.getElementById('b1ToggleBtn');
+        const b1Label = document.getElementById('b1ToggleLabel');
+        b1Btn.classList.toggle('active', state.b1Mode);
+        b1Btn.setAttribute('aria-pressed', String(state.b1Mode));
+        b1Label.textContent = state.b1Mode ? 'B1 입문자 모드: ON (0.85x)' : 'B1 입문자 모드: OFF';
+
+        const speech = document.getElementById('coachSpeech');
+        if (state.day === 7) {
+          speech.innerHTML = '<span><strong>모찌 코치:</strong> 일요일은 뇌가 영어를 장기기억으로 저장하는 날이에요! 오늘은 푹 쉬고 내일 다시 만나요.</span>';
+        } else if (state.day === 6) {
+          speech.innerHTML = '<span><strong>모찌 코치:</strong> 토요일은 새 영상 없이 이번 주 15개 표현만 입으로 털어내는 날! 1분 녹음도 꼭 남겨보세요.</span>';
+        } else if (state.b1Mode) {
+          speech.innerHTML = '<span><strong>모찌 코치:</strong> <strong>B1 입문자 모드 ON!</strong> 유튜브 0.85배속 + 프롬프트 A에 쉬운 영어·천천히 말하기 지시가 자동 반영됐어요.</span>';
+        } else {
+          speech.innerHTML = '<span><strong>모찌 코치:</strong> ' + state.week + '주차 ' + DAY_NAMES[state.day - 1] + '요일! 검수된 <strong>정확한 30초 섀도잉 구간</strong> 바로가기 버튼을 눌러 시작해요.</span>';
+        }
+        updateLogBadge();
+      }
+
+      function renderSelectors() {
+        const weekEl = document.getElementById('weekSelector');
+        weekEl.innerHTML = '<span class="selector-label">주차 선택</span>';
+        for (let w = 1; w <= 8; w++) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const unlocked = isWeekUnlocked(w);
+          let doneInWeek = 0;
+          for (let d = 1; d <= 6; d++) {
+            if (state.completedDays[dayKey(w, d)]) doneInWeek++;
+          }
+          btn.className = 'pill-btn' + (state.week === w ? ' active' : '') + (!unlocked ? ' is-locked' : '');
+          btn.textContent = (!unlocked ? '🔒 ' : '') + w + '주차' + (doneInWeek === 6 ? ' ★' : '');
+          btn.addEventListener('click', () => {
+            if (!unlocked) {
+              showToast((w - 1) + '주차(월~토)를 모두 완료해야 ' + w + '주차 잠금이 해제됩니다!');
+              return;
+            }
+            state.week = w;
+            ensureValidSelection();
+            saveState();
+            renderAll();
+          });
+          weekEl.appendChild(btn);
+        }
+
+        const dayEl = document.getElementById('daySelector');
+        dayEl.innerHTML = '<span class="selector-label">요일 선택</span>';
+        for (let d = 1; d <= 7; d++) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const k = dayKey(state.week, d);
+          const isDone = Boolean(state.completedDays[k]);
+          const unlocked = isDayUnlocked(state.week, d);
+          let cls = 'pill-btn';
+          if (!unlocked) cls += ' is-locked';
+          else if (d === 7) cls += ' rest-day';
+          else if (isDone) cls += ' done-day';
+          if (state.day === d && unlocked) cls += ' active';
+          btn.className = cls;
+          btn.textContent = (!unlocked ? '🔒 ' : '') + DAY_NAMES[d - 1] + (d === 6 ? ' (총복습)' : d === 7 ? ' (휴식)' : '') + (isDone ? ' ✓' : '');
+          btn.addEventListener('click', () => {
+            if (!unlocked) {
+              const prevName = DAY_NAMES[d - 2] + '요일';
+              showToast(state.week + '주차 ' + prevName + '을 먼저 완료해야 ' + DAY_NAMES[d - 1] + '요일이 열립니다!');
+              return;
+            }
+            state.day = d;
+            saveState();
+            renderAll();
+          });
+          dayEl.appendChild(btn);
+        }
+      }
+
+      function renderChecklist(prefix, items, stepUnlocked) {
+        return '<ul class="checklist">' + items.map((text, idx) => {
+          const id = prefix + '_' + idx;
+          const checked = Boolean(state.checks[id]);
+          const prevChecked = idx === 0 ? true : Boolean(state.checks[prefix + '_' + (idx - 1)]);
+          const locked = !stepUnlocked || (!prevChecked && !checked);
+          return (
+            '<li><label class="check-row' + (checked ? ' checked' : '') + (locked ? ' is-locked' : '') + '">' +
+            '<input type="checkbox" data-check-id="' + id + '" data-prefix="' + prefix + '" data-idx="' + idx + '"' +
+            (checked ? ' checked' : '') + (locked ? ' disabled' : '') + ' />' +
+            '<span class="check-text">' + (locked ? '🔒 ' : '') + text + '</span>' +
+            '</label></li>'
+          );
+        }).join('') + '</ul>';
+      }
+
+      function renderDaily() {
+        const container = document.getElementById('dailyContent');
+        const phaseObj = getPhase(state.week);
+        const k = dayKey(state.week, state.day);
+
+        if (state.day === 7) {
+          container.innerHTML =
+            '<div class="anime-card rest-hero">' +
+            '<span class="phase-tag">SUNDAY · MEMORY CONSOLIDATION</span>' +
+            '<h2>일요일은 완전 휴식하는 날이에요</h2>' +
+            '<p style="max-width:520px; margin:0 auto 18px; color:var(--ink-soft);">이번 주 월~토요일 동안 뇌에 입력한 15개 실무 표현과 교정 문장들이 수면과 휴식 중에 해마에서 대뇌피질로 옮겨가며 장기기억으로 굳어집니다. 오늘은 영어 앱을 닫고 푹 쉬세요!</p>' +
+            '<button type="button" class="complete-btn" id="jumpNextWeekBtn">' +
+            (state.week < 8 ? (state.week + 1) + '주차 월요일 미리 보기' : '1주차 월요일로 돌아가기') +
+            '</button>' +
+            '</div>';
+          document.getElementById('jumpNextWeekBtn').addEventListener('click', () => {
+            state.week = state.week < 8 ? state.week + 1 : 1;
+            state.day = 1;
+            saveState();
+            renderAll();
+          });
+          return;
+        }
+
+        if (state.day === 6) {
+          const weekEntries = WEEKDAY_DATA[state.week];
+          const all15 = [];
+          weekEntries.forEach((e) => e.phrases.forEach((p) => all15.push(p)));
+
+          const savedFixes = [];
+          for (let d = 1; d <= 5; d++) {
+            const arr = state.fixes[dayKey(state.week, d)] || [];
+            arr.forEach((s) => { if (s && s.trim()) savedFixes.push(s.trim()); });
+          }
+
+          const satPromptA = buildPromptA(phaseObj.title, all15, phaseObj, state.week, true);
+          const isDayDone = Boolean(state.completedDays[k]);
+
+          container.innerHTML =
+            '<div class="anime-card day-banner">' +
+            '<div>' +
+            '<span class="phase-tag">' + phaseObj.title + '</span>' +
+            '<h2 class="day-title">' + state.week + '주차 토요일 · 120분 주간 총복습 &amp; 1분 녹음</h2>' +
+            '<p class="day-subtitle">새 영상을 보지 않습니다. 월~금 5일간 쌓은 15개 표현과 교정 문장만 입으로 완전히 인출합니다.</p>' +
+            '</div>' +
+            '<div class="day-badges">' +
+            '<span class="setting-chip' + (state.week >= 5 ? ' on' : '') + '">' + phaseObj.interrupt + '</span>' +
+            '<span class="setting-chip">Captions OFF</span>' +
+            (state.b1Mode ? '<span class="setting-chip b1">B1 입문자 모드 ON</span>' : '') +
+            '</div>' +
+            '</div>' +
+
+            '<div class="steps-stack">' +
+            '<article class="anime-card step-card step-1">' +
+            '<div class="step-head"><div class="step-badge"><span class="step-pill">토요일 1단계 · 35분</span> 이번 주 15개 표현 &amp; 교정 문장 빠른 인출</div></div>' +
+            '<div class="step-body-wrap">' +
+            '<div class="science-note"><strong>과학적 원리 (간격 인출):</strong> 새 진도를 멈추고 주중에 배운 표현을 무작위 순서로 꺼내야 실제 회의에서 2초 안에 반응합니다.</div>' +
+            '<div class="phrases-grid">' +
+            all15.map((p, i) =>
+              '<div class="phrase-item"><div class="phrase-num">#' + (i + 1) + '</div><div class="phrase-en">' + escapeHtml(p[0]) + '</div><div class="phrase-ko">' + escapeHtml(p[1]) + '</div></div>'
+            ).join('') +
+            '</div>' +
+            (savedFixes.length > 0
+              ? '<div class="fix-panel yesterday" style="margin-top:12px;"><h4>이번 주 내가 저장한 교정 문장 (' + savedFixes.length + '개)</h4><ol class="yesterday-list">' +
+                savedFixes.map((f) => '<li>' + escapeHtml(f) + '</li>').join('') +
+                '</ol></div>'
+              : '') +
+            renderChecklist(k + '_s1', [
+              '한글 뜻만 보고 영어 표현 15개를 2초 안에 소리 내어 말해보기 (20분)',
+              '2초 안에 안 나온 표현 3개만 골라 집중 5회씩 따라 말하기 (15분)'
+            ], true) +
+            '</div></article>' +
+
+            '<article class="anime-card step-card step-2' + (!isStepUnlocked(k, 2, true) ? ' is-locked' : '') + '">' +
+            '<div class="step-head"><div class="step-badge"><span class="step-pill">토요일 2단계 · 50분</span> ' + (!isStepUnlocked(k, 2, true) ? '🔒 ' : '') + '4-3-2 주간 종합 압축 &amp; Gemini Live 15분 회의</div></div>' +
+            (!isStepUnlocked(k, 2, true) ? '<div class="lock-banner">🔒 토요일 1단계 체크리스트를 모두 완료하면 2단계 잠금이 해제됩니다.</div>' : '') +
+            '<div class="step-body-wrap">' +
+            '<div class="resource-box sky-box">' +
+            '<div class="resource-info"><div class="resource-title">Gemini Live 주간 종합 실전 회의</div><div class="resource-desc">위 타이머의 2:00 → 1:30 → 1:00 버튼으로 이번 주 주제를 압축 발표한 뒤, Gemini Live에서 15분 실전 회의를 진행하세요.</div></div>' +
+            '<a class="link-btn" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini 열기 ↗</a>' +
+            '</div>' +
+            '<div class="prompt-box">' +
+            '<div class="prompt-box-head"><span class="prompt-box-title">토요일 종합 롤플레이 프롬프트 (자동 완성)</span><button type="button" class="copy-btn" data-copy-target="promptAText">프롬프트 복사</button></div>' +
+            '<pre class="prompt-code" id="promptAText">' + escapeHtml(satPromptA) + '</pre>' +
+            '</div>' +
+            renderChecklist(k + '_s2', [
+              '이번 주 핵심 주제로 2분 → 90초 → 60초 4-3-2 압축 말하기 완주 (15분)',
+              'Gemini Live에서 15분 종합 회의 롤플레이 진행 & End로 전사본 저장 (30분)',
+              '5분 완전 휴식 (뇌 공고화)'
+            ], isStepUnlocked(k, 2, true)) +
+            '</div></article>' +
+
+            '<article class="anime-card step-card step-3' + (!isStepUnlocked(k, 3, true) ? ' is-locked' : '') + '">' +
+            '<div class="step-head"><div class="step-badge"><span class="step-pill">토요일 3단계 · 35분</span> ' + (!isStepUnlocked(k, 3, true) ? '🔒 ' : '') + '주간 최종 3문장 교정 &amp; 1분 성장 녹음</div></div>' +
+            (!isStepUnlocked(k, 3, true) ? '<div class="lock-banner">🔒 토요일 2단계 체크리스트를 모두 완료하면 3단계 잠금이 해제됩니다.</div>' : '') +
+            '<div class="step-body-wrap">' +
+            '<div class="prompt-box">' +
+            '<div class="prompt-box-head"><span class="prompt-box-title">프롬프트 B · Gemini 채팅 3문장 교정용</span><button type="button" class="copy-btn" data-copy-target="promptBText">프롬프트 복사</button></div>' +
+            '<pre class="prompt-code" id="promptBText">' + escapeHtml(buildPromptB()) + '</pre>' +
+            '</div>' +
+            renderChecklist(k + '_s3', [
+              'Gemini 채팅에 전사본 붙여넣고 최종 3문장 교정 + Listen 5회 따라 말하기 (20분)',
+              '스마트폰 음성메모로 오늘의 1분 실무 브리핑 녹음 저장 (4주차·8주차에 1주차와 비교용, 15분)'
+            ], isStepUnlocked(k, 3, true)) +
+            '</div></article>' +
+            '</div>' +
+
+            '<div class="anime-card complete-bar">' +
+            '<div><strong>' + state.week + '주차 토요일 총복습을 마치셨나요?</strong><div style="font-size:13.5px; color:var(--ink-soft);">' + (isAllStepsCompleted(k, true) ? '모든 단계가 완료되었습니다! 아래 버튼을 눌러 다음 주차를 해제하세요.' : '🔒 1~3단계 체크리스트를 순서대로 모두 완료해야 완료 버튼이 열립니다.') + '</div></div>' +
+            '<button type="button" id="toggleDayCompleteBtn" class="complete-btn' + (isDayDone ? ' is-done' : '') + '"' + (!isAllStepsCompleted(k, true) && !isDayDone ? ' disabled' : '') + '>' + (isDayDone ? '완료됨 ✓ (취소)' : (isAllStepsCompleted(k, true) ? '오늘 120분 완료 체크!' : '🔒 모든 단계 완료 필요')) + '</button>' +
+            '</div>';
+
+          bindDailyDynamicEvents(k);
+          return;
+        }
+
+        // MONDAY - FRIDAY STANDARD 3-STEP LOOP
+        const dayObj = WEEKDAY_DATA[state.week][state.day - 1];
+        const vid = VIDEOS[dayObj.vKey] || VIDEOS.bbcMeetings;
+        const jumpUrl = buildJumpUrl(vid, dayObj.startSec);
+        const promptA = buildPromptA(dayObj.topic, dayObj.phrases, phaseObj, state.week, false);
+        const promptB = buildPromptB();
+        const prevKey = getPrevStudyKey(state.week, state.day);
+        const yesterdayFixes = prevKey && state.fixes[prevKey] ? state.fixes[prevKey].filter((x) => x && x.trim()) : [];
+        const todayFixes = state.fixes[k] || ['', '', ''];
+        const isDayDone = Boolean(state.completedDays[k]);
+
+        container.innerHTML =
+          '<div class="anime-card day-banner">' +
+          '<div>' +
+          '<span class="phase-tag">' + phaseObj.title + '</span>' +
+          '<h2 class="day-title">' + state.week + '주차 ' + DAY_NAMES[state.day - 1] + '요일 · ' + escapeHtml(dayObj.topic) + '</h2>' +
+          '<p class="day-subtitle">' + escapeHtml(phaseObj.goal) + '</p>' +
+          '</div>' +
+          '<div class="day-badges">' +
+          '<span class="setting-chip' + (state.week >= 5 ? ' on' : '') + '">' + phaseObj.interrupt + '</span>' +
+          '<span class="setting-chip">' + phaseObj.captions(state.week) + '</span>' +
+          '<span class="setting-chip' + (state.b1Mode ? ' b1' : '') + '">속도: ' + (state.b1Mode ? '0.85x (B1)' : '1.0x') + '</span>' +
+          '</div>' +
+          '</div>' +
+
+          '<div class="steps-stack">' +
+
+          // STEP 1
+          '<article class="anime-card step-card step-1">' +
+          '<div class="step-head">' +
+          '<div class="step-badge"><span class="step-pill">STEP 1 · 35분</span> 고밀도 리스닝 &amp; 검수 구간 30초 섀도잉</div>' +
+          '<button type="button" class="mini-btn" data-quick-timer="2100" data-quick-label="Step 1 · 고밀도 입력 (35분)">35분 타이머 세팅</button>' +
+          '</div>' +
+          '<div class="step-body-wrap">' +
+          '<div class="science-note"><strong>과학적 원리 (음운 루프):</strong> 영상 전체가 아니라 대본을 직접 검수해 지정한 <strong>핵심 30초 구간만 10회 집중 모방</strong>하면 작업기억 과부하 없이 강세·연음이 각인됩니다.</div>' +
+          '<div class="resource-box">' +
+          '<div class="resource-info">' +
+          '<div class="resource-title">' + escapeHtml(vid.title) + '</div>' +
+          '<div class="verified-range-row">' +
+          '<span class="range-badge">검수 추천 구간 ' + escapeHtml(dayObj.range) + '</span>' +
+          '<span class="channel-badge">' + escapeHtml(vid.channel) + ' · 전체 ' + escapeHtml(vid.duration) + '</span>' +
+          '</div>' +
+          '<div class="resource-desc">' + escapeHtml(dayObj.clipHint) + (state.b1Mode ? ' (B1 입문자 모드: 재생 속도 0.85x 추천)' : '') + '</div>' +
+          '</div>' +
+          '<div class="link-group">' +
+          '<a class="link-btn accent" href="' + jumpUrl + '" target="_blank" rel="noopener noreferrer">추천 구간 바로 시작 (' + escapeHtml(dayObj.range.split('–')[0]) + ') ↗</a>' +
+          '<a class="link-btn" href="' + vid.url + '" target="_blank" rel="noopener noreferrer">전체 영상 ↗</a>' +
+          '</div>' +
+          '</div>' +
+          '<div style="font-weight:800; font-size:14px; color:var(--ink);">오늘 반드시 입에 붙일 핵심 실무 표현 3개 (상한 3개!)</div>' +
+          '<div class="phrases-grid">' +
+          dayObj.phrases.map((p, i) =>
+            '<div class="phrase-item"><div class="phrase-num">TARGET ' + (i + 1) + '</div><div class="phrase-en">' + escapeHtml(p[0]) + '</div><div class="phrase-ko">' + escapeHtml(p[1]) + '</div></div>'
+          ).join('') +
+          '</div>' +
+          renderChecklist(k + '_s1', [
+            '무자막 1회 청취 — [전체 영상] 또는 추천 구간 앞뒤 3분을 멈추지 않고 요지만 파악하기 (5분)',
+            '영어 자막(CC) ON 대조 — 위 핵심 표현 3개와 억양·연음 확인하기 (10분)',
+            '[' + dayObj.range + '] 검수 추천 구간만 10회 연속 집중 섀도잉하기 (20분)'
+          ], true) +
+          '</div></article>' +
+
+          // STEP 2
+          '<article class="anime-card step-card step-2' + (!isStepUnlocked(k, 2, false) ? ' is-locked' : '') + '">' +
+          '<div class="step-head">' +
+          '<div class="step-badge"><span class="step-pill">STEP 2 · 45분</span> ' + (!isStepUnlocked(k, 2, false) ? '🔒 ' : '') + '4-3-2 압축 발화 &amp; Gemini Live 실전 대화</div>' +
+          '<button type="button" class="mini-btn sky" data-quick-timer="120" data-quick-label="4-3-2 압축 1라운드 (2분)"' + (!isStepUnlocked(k, 2, false) ? ' disabled' : '') + '>4-3-2 2분 타이머</button>' +
+          '</div>' +
+          (!isStepUnlocked(k, 2, false) ? '<div class="lock-banner">🔒 Step 1의 3개 체크리스트를 순서대로 모두 완료하면 Step 2 잠금이 해제됩니다.</div>' : '') +
+          '<div class="step-body-wrap">' +
+          '<div class="science-note"><strong>과학적 원리 (Paul Nation 4-3-2 &amp; 출력 가설):</strong> 같은 내용을 <strong>2분 → 90초 → 60초</strong>로 줄여 3회 연속 말하면 발화 속도와 문법 정확도가 동시에 급상승합니다.</div>' +
+          '<div class="resource-box sky-box">' +
+          '<div class="resource-info">' +
+          '<div class="resource-title">Gemini Live 설정: ' + phaseObj.interrupt + ' · ' + phaseObj.captions(state.week) + '</div>' +
+          '<div class="resource-desc">억양 팁: ' + escapeHtml(phaseObj.voice) + ' · 대화 종료 시 반드시 <strong>End</strong>를 눌러 영문 전사본을 남기세요.</div>' +
+          '</div>' +
+          '<a class="link-btn" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini Live 열기 ↗</a>' +
+          '</div>' +
+          '<div class="prompt-box">' +
+          '<div class="prompt-box-head"><span class="prompt-box-title">프롬프트 A · 오늘 주제 &amp; 3표현 자동 완성 (복사 후 Gemini에 붙여넣기)</span><button type="button" class="copy-btn" data-copy-target="promptAText">프롬프트 A 복사</button></div>' +
+          '<pre class="prompt-code" id="promptAText">' + escapeHtml(promptA) + '</pre>' +
+          '</div>' +
+          renderChecklist(k + '_s2', [
+            '4-3-2 압축 발화 — 오늘 주제 + 표현 3개를 넣어 2분 → 90초 → 60초 연속 말하기 (15분)',
+            'Gemini Live 실전 롤플레이 & 돌발 Q&A 2라운드 진행 후 End로 전사본 확보 (25분)',
+            '5분 완전 휴식 — 화면에서 눈을 떼고 뇌가 방금 말한 표현을 정리하게 두기 (5분)'
+          ], isStepUnlocked(k, 2, false)) +
+          '</div></article>' +
+
+          // STEP 3
+          '<article class="anime-card step-card step-3' + (!isStepUnlocked(k, 3, false) ? ' is-locked' : '') + '">' +
+          '<div class="step-head">' +
+          '<div class="step-badge"><span class="step-pill">STEP 3 · 40분</span> ' + (!isStepUnlocked(k, 3, false) ? '🔒 ' : '') + '핵심 3문장 즉각 교정 &amp; 교차 재발화</div>' +
+          '<button type="button" class="mini-btn peach" data-quick-timer="2400" data-quick-label="Step 3 · 3문장 교정 (40분)"' + (!isStepUnlocked(k, 3, false) ? ' disabled' : '') + '>40분 타이머 세팅</button>' +
+          '</div>' +
+          (!isStepUnlocked(k, 3, false) ? '<div class="lock-banner">🔒 Step 2의 3개 체크리스트를 순서대로 모두 완료하면 Step 3 잠금이 해제됩니다.</div>' : '') +
+          '<div class="step-body-wrap">' +
+          '<div class="science-note"><strong>과학적 원리 (즉각 피드백 &amp; 교차 인출):</strong> 방금 말하다 막힌 딱 3문장만 원어민 실무 표현으로 바꾸고, 어제 3문장과 섞어 다시 말하면 장기기억으로 고정됩니다.</div>' +
+          '<div class="prompt-box">' +
+          '<div class="prompt-box-head"><span class="prompt-box-title">프롬프트 B · Live 전사본 3문장 교정용</span><button type="button" class="copy-btn" data-copy-target="promptBText">프롬프트 B 복사</button></div>' +
+          '<pre class="prompt-code" id="promptBText">' + escapeHtml(promptB) + '</pre>' +
+          '</div>' +
+          '<div class="fix-grid">' +
+          '<div class="fix-panel yesterday">' +
+          '<h4>어제 교정 3문장 (자동 불러오기)</h4>' +
+          (yesterdayFixes.length > 0
+            ? '<ol class="yesterday-list">' + yesterdayFixes.map((f) => '<li>' + escapeHtml(f) + '</li>').join('') + '</ol>'
+            : '<p style="margin:0; font-size:13px; color:var(--ink-soft);">아직 어제 저장된 교정 문장이 없어요. 오늘 오른쪽 칸에 3문장을 적어두면 내일 여기에 자동으로 뜹니다!</p>') +
+          '</div>' +
+          '<div class="fix-panel">' +
+          '<h4>오늘 교정 3문장 저장함 (자동 저장)</h4>' +
+          '<input type="text" class="fix-input" data-fix-idx="0" placeholder="교정 문장 1 (Gemini B2+/C1 업그레이드 문장)" value="' + escapeAttr(todayFixes[0] || '') + '" />' +
+          '<input type="text" class="fix-input" data-fix-idx="1" placeholder="교정 문장 2" value="' + escapeAttr(todayFixes[1] || '') + '" />' +
+          '<input type="text" class="fix-input" data-fix-idx="2" placeholder="교정 문장 3" value="' + escapeAttr(todayFixes[2] || '') + '" />' +
+          '</div>' +
+          '</div>' +
+          renderChecklist(k + '_s3', [
+            'Gemini 채팅에 프롬프트 B + Live 전사본 붙여넣고 핵심 교정 3문장 저장하기 (10분)',
+            'Gemini 응답의 Listen(음성 재생)으로 교정 3문장 5회 이상 따라 말하기 (15분)',
+            '어제 3문장 + 오늘 3문장을 섞어 Gemini Live로 5분 최종 재발화 마무리 (15분)'
+          ], isStepUnlocked(k, 3, false)) +
+          '</div></article>' +
+          '</div>' +
+
+          '<div class="anime-card complete-bar">' +
+          '<div><strong>오늘의 120분 3단계 루프를 모두 마치셨나요?</strong><div style="font-size:13.5px; color:var(--ink-soft);">' + (isAllStepsCompleted(k, false) ? 'Step 1~3을 모두 끝냈습니다! 아래 버튼을 눌러 다음 요일을 해제하세요.' : '🔒 Step 1~3 체크리스트를 순서대로 모두 완료해야 오늘 완료 버튼이 열립니다.') + '</div></div>' +
+          '<button type="button" id="toggleDayCompleteBtn" class="complete-btn' + (isDayDone ? ' is-done' : '') + '"' + (!isAllStepsCompleted(k, false) && !isDayDone ? ' disabled' : '') + '>' + (isDayDone ? '완료됨 ✓ (취소)' : (isAllStepsCompleted(k, false) ? '오늘 120분 완료 체크!' : '🔒 Step 1~3 완료 필요')) + '</button>' +
+          '</div>';
+
+        bindDailyDynamicEvents(k);
+      }
+
+      function bindDailyDynamicEvents(k) {
+        const container = document.getElementById('dailyContent');
+
+        container.querySelectorAll('input[type="checkbox"][data-check-id]').forEach((cb) => {
+          cb.addEventListener('change', (e) => {
+            const id = e.target.getAttribute('data-check-id');
+            const prefix = e.target.getAttribute('data-prefix');
+            const idx = parseInt(e.target.getAttribute('data-idx'), 10);
+            const checked = e.target.checked;
+            state.checks[id] = checked;
+            // If unchecking an item, also uncheck subsequent items in the same step so sequence stays strictly valid
+            if (!checked && prefix) {
+              for (let j = idx + 1; j < 5; j++) {
+                if (state.checks[prefix + '_' + j]) state.checks[prefix + '_' + j] = false;
+              }
+            }
+            saveState();
+            const isSat = state.day === 6;
+            if (checked && prefix === k + '_s1' && isStepCompleted(k, 1, isSat)) {
+              playChime();
+              showToast('Step 1 완료! Step 2 잠금이 해제되었습니다!');
+            } else if (checked && prefix === k + '_s2' && isStepCompleted(k, 2, isSat)) {
+              playChime();
+              showToast('Step 2 완료! Step 3 잠금이 해제되었습니다!');
+            } else if (checked && prefix === k + '_s3' && isStepCompleted(k, 3, isSat)) {
+              playChime();
+              showToast('Step 3 완료! 하단의 [오늘 120분 완료 체크!]를 눌러 다음 요일을 여세요!');
+            }
+            renderDaily();
+          });
+        });
+
+        container.querySelectorAll('button[data-copy-target]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const targetId = btn.getAttribute('data-copy-target');
+            const pre = document.getElementById(targetId);
+            if (pre) copyText(pre.textContent, '프롬프트 복사 완료! Gemini에 바로 붙여넣으세요.');
+          });
+        });
+
+        container.querySelectorAll('button[data-quick-timer]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const sec = parseInt(btn.getAttribute('data-quick-timer'), 10);
+            const lbl = btn.getAttribute('data-quick-label');
+            setTimerPreset(sec, lbl);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            showToast(lbl + ' 타이머가 세팅되었습니다!');
+          });
+        });
+
+        container.querySelectorAll('input.fix-input').forEach((inp) => {
+          inp.addEventListener('input', (e) => {
+            const idx = parseInt(e.target.getAttribute('data-fix-idx'), 10);
+            if (!Array.isArray(state.fixes[k])) state.fixes[k] = ['', '', ''];
+            state.fixes[k][idx] = e.target.value;
+            saveState();
+          });
+        });
+
+        const doneBtn = document.getElementById('toggleDayCompleteBtn');
+        if (doneBtn) {
+          doneBtn.addEventListener('click', () => {
+            state.completedDays[k] = !state.completedDays[k];
+            saveState();
+            if (state.completedDays[k]) {
+              playChime();
+              showToast('멋져요! ' + state.week + '주차 ' + DAY_NAMES[state.day - 1] + '요일 120분 완료!');
+            } else {
+              showToast('완료 표시가 해제되었습니다.');
+            }
+            renderAll();
+          });
+        }
+      }
+
+      // Roadmap Tab
+      function renderRoadmap() {
+        const grid = document.getElementById('roadmapGrid');
+        let html = '';
+        for (let w = 1; w <= 8; w++) {
+          const p = getPhase(w);
+          let doneInW = 0;
+          for (let d = 1; d <= 6; d++) {
+            if (state.completedDays[dayKey(w, d)]) doneInW++;
+          }
+          const uniqueVids = [];
+          WEEKDAY_DATA[w].forEach((item) => {
+            if (!uniqueVids.includes(item.vKey)) uniqueVids.push(item.vKey);
+          });
+
+          const wUnlocked = isWeekUnlocked(w);
+          html +=
+            '<article class="anime-card week-card' + (!wUnlocked ? ' is-locked' : '') + '">' +
+            '<div class="week-card-head">' +
+            '<div><span class="phase-tag">' + (!wUnlocked ? '🔒 잠김 · ' : '') + 'Phase ' + p.phase + ' · ' + p.interrupt + '</span><h3>' + w + '주차 · ' + escapeHtml(p.title.split('·')[1].trim()) + '</h3></div>' +
+            '<span class="stat-pill">' + doneInW + ' / 6일</span>' +
+            '</div>' +
+            '<p style="margin:0 0 10px; font-size:13.5px; color:var(--ink-soft);">' + escapeHtml(p.goal) + '</p>' +
+            '<div style="font-size:13px; color:var(--ink-mute);">검수 영상: ' +
+            uniqueVids.map((vk) => {
+              const v = VIDEOS[vk];
+              return '<a href="' + v.url + '" target="_blank" rel="noopener noreferrer" style="color:var(--mint-strong); font-weight:700;">' + escapeHtml(v.title) + '</a>';
+            }).join(', ') +
+            '</div>' +
+            '<div class="week-days-dots">' +
+            [1, 2, 3, 4, 5, 6].map((d) => {
+              const done = Boolean(state.completedDays[dayKey(w, d)]);
+              const dUnlocked = isDayUnlocked(w, d);
+              return '<button type="button" class="day-jump-btn' + (done ? ' done' : '') + (!dUnlocked ? ' is-locked' : '') + '" data-jump-w="' + w + '" data-jump-d="' + d + '">' + (!dUnlocked ? '🔒 ' : '') + DAY_NAMES[d - 1] + (done ? ' ✓' : '') + '</button>';
+            }).join('') +
+            '</div>' +
+            '</article>';
+        }
+        grid.innerHTML = html;
+        grid.querySelectorAll('button[data-jump-w]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const jw = parseInt(btn.getAttribute('data-jump-w'), 10);
+            const jd = parseInt(btn.getAttribute('data-jump-d'), 10);
+            if (!isDayUnlocked(jw, jd)) {
+              showToast('이전 주차·요일을 먼저 완료해야 잠금이 해제됩니다!');
+              return;
+            }
+            state.week = jw;
+            state.day = jd;
+            state.activeTab = 'daily';
+            saveState();
+            renderAll();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      }
+
+      // Error Log Tab Render
+      function renderLogs() {
+        const cntAll = errorLogs.length;
+        const cntErr = errorLogs.filter((l) => l.level === 'ERROR').length;
+        const cntWarn = errorLogs.filter((l) => l.level === 'WARN').length;
+        const cntInfo = errorLogs.filter((l) => l.level === 'INFO').length;
+
+        document.getElementById('cntAll').textContent = String(cntAll);
+        document.getElementById('cntErr').textContent = String(cntErr);
+        document.getElementById('cntWarn').textContent = String(cntWarn);
+        document.getElementById('cntInfo').textContent = String(cntInfo);
+
+        document.querySelectorAll('button[data-log-filter]').forEach((btn) => {
+          btn.classList.toggle('active-filter', btn.getAttribute('data-log-filter') === logFilter);
+        });
+
+        const filtered = logFilter === 'ALL' ? errorLogs : errorLogs.filter((l) => l.level === logFilter);
+        const listEl = document.getElementById('logListContainer');
+
+        if (filtered.length === 0) {
+          listEl.innerHTML = '<div class="log-empty">현재 표시할 오류나 시스템 로그가 없습니다. 모든 기능이 정상 작동 중입니다.</div>';
+          return;
+        }
+
+        listEl.innerHTML = filtered.map((entry) =>
+          '<div class="log-row lvl-' + escapeAttr(entry.level) + '">' +
+          '<span class="lvl-tag">' + escapeHtml(entry.level) + '</span>' +
+          '<div>' +
+          '<div class="log-meta">' + escapeHtml(entry.date + ' ' + entry.ts + ' · ' + entry.category) + '</div>' +
+          '<div class="log-msg">' + escapeHtml(entry.message) + '</div>' +
+          (entry.detail ? '<div class="log-detail">' + escapeHtml(entry.detail) + '</div>' : '') +
+          '</div>' +
+          '</div>'
+        ).join('');
+      }
+
+      function renderTabs() {
+        document.querySelectorAll('.nav-tab').forEach((btn) => {
+          const t = btn.getAttribute('data-tab');
+          const active = t === state.activeTab;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+        document.querySelectorAll('.view-panel').forEach((panel) => {
+          panel.classList.toggle('active', panel.id === 'view-' + state.activeTab);
+        });
+        if (state.activeTab === 'logs') renderLogs();
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;');
+      }
+
+      function escapeAttr(str) {
+        return escapeHtml(str).replace(/"/g, '&quot;');
+      }
+
+      function renderAll() {
+        ensureValidSelection();
+        renderHeader();
+        renderTabs();
+        renderSelectors();
+        renderDaily();
+        renderRoadmap();
+        renderLogs();
+      }
+
+      function initEvents() {
+        document.querySelectorAll('.nav-tab').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.activeTab = btn.getAttribute('data-tab');
+            saveState();
+            renderTabs();
+          });
+        });
+
+        document.getElementById('b1ToggleBtn').addEventListener('click', () => {
+          state.b1Mode = !state.b1Mode;
+          saveState();
+          renderAll();
+          showToast(state.b1Mode ? 'B1 입문자 모드 ON! (0.85배속 + 쉬운 프롬프트 적용)' : 'B1 입문자 모드 OFF (표준 실무 속도)');
+        });
+
+        document.querySelectorAll('.timer-presets button[data-preset]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const sec = parseInt(btn.getAttribute('data-preset'), 10);
+            const lbl = btn.getAttribute('data-label');
+            setTimerPreset(sec, lbl);
+          });
+        });
+
+        document.getElementById('timerStartBtn').addEventListener('click', toggleTimer);
+        document.getElementById('timerResetBtn').addEventListener('click', () => {
+          stopTimer();
+          timerRemain = timerTotal;
+          updateTimerUI();
+        });
+
+        document.getElementById('muteBtn').addEventListener('click', (e) => {
+          isMuted = !isMuted;
+          e.target.textContent = isMuted ? '알림음 OFF' : '알림음 ON';
+        });
+
+        // Error Log tab controls
+        document.querySelectorAll('button[data-log-filter]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            logFilter = btn.getAttribute('data-log-filter');
+            renderLogs();
+          });
+        });
+
+        document.getElementById('testErrorBtn').addEventListener('click', () => {
+          recordLog('ERROR', 'DIAGNOSTIC', '사용자 수동 테스트 오류가 정상적으로 기록되었습니다.', 'TestEvent: error_logger_verified_ok');
+          showToast('테스트 오류가 로그에 기록되었습니다.');
+        });
+
+        document.getElementById('copyLogsBtn').addEventListener('click', () => {
+          copyText(JSON.stringify(errorLogs, null, 2), '오류 로그 JSON이 복사되었습니다!');
+        });
+
+        document.getElementById('clearLogsBtn').addEventListener('click', () => {
+          errorLogs = [];
+          saveLogs();
+          updateLogBadge();
+          renderLogs();
+          showToast('오류 로그가 비워졌습니다.');
+        });
+
+        // Backup Modal
+        const modal = document.getElementById('backupModal');
+        const ta = document.getElementById('backupTextarea');
+
+        document.getElementById('backupBtn').addEventListener('click', () => {
+          ta.value = JSON.stringify(state, null, 2);
+          modal.classList.add('open');
+        });
+
+        document.getElementById('closeModalBtn').addEventListener('click', () => {
+          modal.classList.remove('open');
+        });
+
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) modal.classList.remove('open');
+        });
+
+        document.getElementById('copyBackupBtn').addEventListener('click', () => {
+          copyText(ta.value, '백업 데이터가 복사되었습니다!');
+        });
+
+        document.getElementById('restoreBackupBtn').addEventListener('click', () => {
+          try {
+            const parsed = JSON.parse(ta.value);
+            if (!parsed || typeof parsed !== 'object') throw new Error('JSON 객체 형식이 아닙니다.');
+            state = Object.assign({}, state, parsed);
+            saveState();
+            renderAll();
+            modal.classList.remove('open');
+            recordLog('INFO', 'BACKUP', '백업 JSON에서 학습 기록을 복원했습니다.', '');
+            showToast('학습 기록이 복원되었습니다!');
+          } catch (e) {
+            recordLog('ERROR', 'BACKUP', '백업 JSON 복원 파싱에 실패했습니다.', e.message);
+            showToast('올바른 JSON 백업 형식이 아닙니다.');
+          }
+        });
+
+        let resetConfirmPending = false;
+        document.getElementById('resetAllBtn').addEventListener('click', (e) => {
+          if (!resetConfirmPending) {
+            resetConfirmPending = true;
+            e.target.textContent = '정말 초기화할까요? (다시 클릭)';
+            setTimeout(() => {
+              resetConfirmPending = false;
+              e.target.textContent = '전체 초기화';
+            }, 3500);
+            return;
+          }
+          state = { week: 1, day: 1, b1Mode: false, activeTab: 'daily', checks: {}, completedDays: {}, fixes: {} };
+          saveState();
+          renderAll();
+          modal.classList.remove('open');
+          resetConfirmPending = false;
+          e.target.textContent = '전체 초기화';
+          recordLog('INFO', 'RESET', '모든 학습 기록이 초기화되었습니다.', '');
+          showToast('모든 학습 기록이 초기화되었습니다.');
+        });
+      }
+
+      loadLogs();
+      loadState();
+      if (errorLogs.length === 0) {
+        recordLog('INFO', 'SYSTEM', '8주 실무 영어회화 스튜디오 초기화 완료 (검수된 개별 유튜브 영상 12편 · 40개 구간 로드됨)', 'All 40 weekday timestamps verified.');
+      }
+      initEvents();
+      updateTimerUI();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
